@@ -1,0 +1,187 @@
+{
+  "source_model": "speechbrain/spkrec-ecapa-voxceleb",
+  "audio_file": "/Users/khushigoyal/Downloads/Speech_diarization/data/uploaded/_@SamayRainaOfficial Does Not HESITATE \ud83e\udd23 Ft. Ranveer Allahbadia _ TGIKS _ Netflix India.webm",
+  "annotations_file": "/Users/khushigoyal/Downloads/Speech_diarization/data/uploaded/annotations.json",
+  "annotation_type": "human_verified_speaker_diarization",
+  "speaker_to_id": {
+    "Speaker A": 0,
+    "Speaker B": 1,
+    "Speaker C": 2,
+    "Speaker D": 3
+  },
+  "total_clean_windows": 155,
+  "overlap_or_ambiguous_windows_skipped": 32,
+  "train_windows": 136,
+  "validation_windows": 19,
+  "validation_split": "20-second grouped time blocks",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 10.430182353538626,
+      "val_loss": 9.724069277445475,
+      "val_accuracy": 0.2631578947368421,
+      "val_macro_f1": 0.1801470588235294,
+      "val_confusion_matrix": [
+        [
+          4,
+          3,
+          6,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.211765649235424,
+      "val_loss": 12.046466191609701,
+      "val_accuracy": 0.2631578947368421,
+      "val_macro_f1": 0.21764705882352942,
+      "val_confusion_matrix": [
+        [
+          4,
+          1,
+          8,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4271362358151806,
+      "val_loss": 17.51776186625163,
+      "val_accuracy": 0.15789473684210525,
+      "val_macro_f1": 0.15238095238095237,
+      "val_confusion_matrix": [
+        [
+          1,
+          2,
+          10,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.036439941173787516,
+      "val_loss": 16.855961163838703,
+      "val_accuracy": 0.21052631578947367,
+      "val_macro_f1": 0.2,
+      "val_confusion_matrix": [
+        [
+          2,
+          1,
+          10,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.003509149164309555,
+      "val_loss": 14.733592669169107,
+      "val_accuracy": 0.21052631578947367,
+      "val_macro_f1": 0.19375,
+      "val_confusion_matrix": [
+        [
+          3,
+          1,
+          9,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    }
+  ],
+  "best_validation_macro_f1": 0.21764705882352942,
+  "checkpoint": "/Users/khushigoyal/Downloads/Speech_diarization/ecapa_frontend_training_outputs/best_ecapa_frontend_finetuned.pt",
+  "note": "This is closed-set classification for the speakers in this recording. It does not by itself create a general open-set diarization model."
+}

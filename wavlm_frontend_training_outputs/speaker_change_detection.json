@@ -1,0 +1,4482 @@
+{
+  "task": "speaker_change_detection",
+  "audio_file": "/Users/khushigoyal/Downloads/Speech_diarization/data/uploaded/_@SamayRainaOfficial Does Not HESITATE \ud83e\udd23 Ft. Ranveer Allahbadia _ TGIKS _ Netflix India.webm",
+  "model": "microsoft/wavlm-base-plus",
+  "checkpoint": "/Users/khushigoyal/Downloads/Speech_diarization/wavlm_frontend_training_outputs/best_wavlm_speaker_change.pt",
+  "best_epoch": 1,
+  "sample_rate_hz": 16000,
+  "window_sec": 2.0,
+  "step_sec": 0.5,
+  "threshold": 0.341193,
+  "annotation_type": "human_verified_speaker_diarization",
+  "predicted_speaker_changes": 397,
+  "predicted_no_changes": 241,
+  "predictions": [
+    {
+      "time_sec": 1.0,
+      "window_start_sec": 0.0,
+      "window_end_sec": 2.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.428996
+    },
+    {
+      "time_sec": 1.5,
+      "window_start_sec": 0.5,
+      "window_end_sec": 2.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.441863
+    },
+    {
+      "time_sec": 2.0,
+      "window_start_sec": 1.0,
+      "window_end_sec": 3.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.453861
+    },
+    {
+      "time_sec": 2.5,
+      "window_start_sec": 1.5,
+      "window_end_sec": 3.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.449334
+    },
+    {
+      "time_sec": 3.0,
+      "window_start_sec": 2.0,
+      "window_end_sec": 4.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.492167
+    },
+    {
+      "time_sec": 3.5,
+      "window_start_sec": 2.5,
+      "window_end_sec": 4.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.482362
+    },
+    {
+      "time_sec": 4.0,
+      "window_start_sec": 3.0,
+      "window_end_sec": 5.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.477842
+    },
+    {
+      "time_sec": 4.5,
+      "window_start_sec": 3.5,
+      "window_end_sec": 5.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.437334
+    },
+    {
+      "time_sec": 5.0,
+      "window_start_sec": 4.0,
+      "window_end_sec": 6.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.38092
+    },
+    {
+      "time_sec": 5.5,
+      "window_start_sec": 4.5,
+      "window_end_sec": 6.5,
+      "label": "No speaker change",
+      "change_probability": 0.33566
+    },
+    {
+      "time_sec": 6.0,
+      "window_start_sec": 5.0,
+      "window_end_sec": 7.0,
+      "label": "No speaker change",
+      "change_probability": 0.328137
+    },
+    {
+      "time_sec": 6.5,
+      "window_start_sec": 5.5,
+      "window_end_sec": 7.5,
+      "label": "No speaker change",
+      "change_probability": 0.311974
+    },
+    {
+      "time_sec": 7.0,
+      "window_start_sec": 6.0,
+      "window_end_sec": 8.0,
+      "label": "No speaker change",
+      "change_probability": 0.312149
+    },
+    {
+      "time_sec": 7.5,
+      "window_start_sec": 6.5,
+      "window_end_sec": 8.5,
+      "label": "No speaker change",
+      "change_probability": 0.315852
+    },
+    {
+      "time_sec": 8.0,
+      "window_start_sec": 7.0,
+      "window_end_sec": 9.0,
+      "label": "No speaker change",
+      "change_probability": 0.318591
+    },
+    {
+      "time_sec": 8.5,
+      "window_start_sec": 7.5,
+      "window_end_sec": 9.5,
+      "label": "No speaker change",
+      "change_probability": 0.32185
+    },
+    {
+      "time_sec": 9.0,
+      "window_start_sec": 8.0,
+      "window_end_sec": 10.0,
+      "label": "No speaker change",
+      "change_probability": 0.302965
+    },
+    {
+      "time_sec": 9.5,
+      "window_start_sec": 8.5,
+      "window_end_sec": 10.5,
+      "label": "No speaker change",
+      "change_probability": 0.307121
+    },
+    {
+      "time_sec": 10.0,
+      "window_start_sec": 9.0,
+      "window_end_sec": 11.0,
+      "label": "No speaker change",
+      "change_probability": 0.306495
+    },
+    {
+      "time_sec": 10.5,
+      "window_start_sec": 9.5,
+      "window_end_sec": 11.5,
+      "label": "No speaker change",
+      "change_probability": 0.325746
+    },
+    {
+      "time_sec": 11.0,
+      "window_start_sec": 10.0,
+      "window_end_sec": 12.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.380992
+    },
+    {
+      "time_sec": 11.5,
+      "window_start_sec": 10.5,
+      "window_end_sec": 12.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.407838
+    },
+    {
+      "time_sec": 12.0,
+      "window_start_sec": 11.0,
+      "window_end_sec": 13.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.42249
+    },
+    {
+      "time_sec": 12.5,
+      "window_start_sec": 11.5,
+      "window_end_sec": 13.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.390584
+    },
+    {
+      "time_sec": 13.0,
+      "window_start_sec": 12.0,
+      "window_end_sec": 14.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.35659
+    },
+    {
+      "time_sec": 13.5,
+      "window_start_sec": 12.5,
+      "window_end_sec": 14.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.345371
+    },
+    {
+      "time_sec": 14.0,
+      "window_start_sec": 13.0,
+      "window_end_sec": 15.0,
+      "label": "No speaker change",
+      "change_probability": 0.322096
+    },
+    {
+      "time_sec": 14.5,
+      "window_start_sec": 13.5,
+      "window_end_sec": 15.5,
+      "label": "No speaker change",
+      "change_probability": 0.336177
+    },
+    {
+      "time_sec": 15.0,
+      "window_start_sec": 14.0,
+      "window_end_sec": 16.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.406322
+    },
+    {
+      "time_sec": 15.5,
+      "window_start_sec": 14.5,
+      "window_end_sec": 16.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.440234
+    },
+    {
+      "time_sec": 16.0,
+      "window_start_sec": 15.0,
+      "window_end_sec": 17.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.474461
+    },
+    {
+      "time_sec": 16.5,
+      "window_start_sec": 15.5,
+      "window_end_sec": 17.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.474758
+    },
+    {
+      "time_sec": 17.0,
+      "window_start_sec": 16.0,
+      "window_end_sec": 18.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.523868
+    },
+    {
+      "time_sec": 17.5,
+      "window_start_sec": 16.5,
+      "window_end_sec": 18.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.538667
+    },
+    {
+      "time_sec": 18.0,
+      "window_start_sec": 17.0,
+      "window_end_sec": 19.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.542959
+    },
+    {
+      "time_sec": 18.5,
+      "window_start_sec": 17.5,
+      "window_end_sec": 19.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.583979
+    },
+    {
+      "time_sec": 19.0,
+      "window_start_sec": 18.0,
+      "window_end_sec": 20.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.59307
+    },
+    {
+      "time_sec": 19.5,
+      "window_start_sec": 18.5,
+      "window_end_sec": 20.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.548044
+    },
+    {
+      "time_sec": 20.0,
+      "window_start_sec": 19.0,
+      "window_end_sec": 21.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.481775
+    },
+    {
+      "time_sec": 20.5,
+      "window_start_sec": 19.5,
+      "window_end_sec": 21.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.400639
+    },
+    {
+      "time_sec": 21.0,
+      "window_start_sec": 20.0,
+      "window_end_sec": 22.0,
+      "label": "No speaker change",
+      "change_probability": 0.340184
+    },
+    {
+      "time_sec": 21.5,
+      "window_start_sec": 20.5,
+      "window_end_sec": 22.5,
+      "label": "No speaker change",
+      "change_probability": 0.324995
+    },
+    {
+      "time_sec": 22.0,
+      "window_start_sec": 21.0,
+      "window_end_sec": 23.0,
+      "label": "No speaker change",
+      "change_probability": 0.319068
+    },
+    {
+      "time_sec": 22.5,
+      "window_start_sec": 21.5,
+      "window_end_sec": 23.5,
+      "label": "No speaker change",
+      "change_probability": 0.320091
+    },
+    {
+      "time_sec": 23.0,
+      "window_start_sec": 22.0,
+      "window_end_sec": 24.0,
+      "label": "No speaker change",
+      "change_probability": 0.316187
+    },
+    {
+      "time_sec": 23.5,
+      "window_start_sec": 22.5,
+      "window_end_sec": 24.5,
+      "label": "No speaker change",
+      "change_probability": 0.306001
+    },
+    {
+      "time_sec": 24.0,
+      "window_start_sec": 23.0,
+      "window_end_sec": 25.0,
+      "label": "No speaker change",
+      "change_probability": 0.3082
+    },
+    {
+      "time_sec": 24.5,
+      "window_start_sec": 23.5,
+      "window_end_sec": 25.5,
+      "label": "No speaker change",
+      "change_probability": 0.316216
+    },
+    {
+      "time_sec": 25.0,
+      "window_start_sec": 24.0,
+      "window_end_sec": 26.0,
+      "label": "No speaker change",
+      "change_probability": 0.320154
+    },
+    {
+      "time_sec": 25.5,
+      "window_start_sec": 24.5,
+      "window_end_sec": 26.5,
+      "label": "No speaker change",
+      "change_probability": 0.325727
+    },
+    {
+      "time_sec": 26.0,
+      "window_start_sec": 25.0,
+      "window_end_sec": 27.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.343164
+    },
+    {
+      "time_sec": 26.5,
+      "window_start_sec": 25.5,
+      "window_end_sec": 27.5,
+      "label": "No speaker change",
+      "change_probability": 0.340776
+    },
+    {
+      "time_sec": 27.0,
+      "window_start_sec": 26.0,
+      "window_end_sec": 28.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.343069
+    },
+    {
+      "time_sec": 27.5,
+      "window_start_sec": 26.5,
+      "window_end_sec": 28.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.349438
+    },
+    {
+      "time_sec": 28.0,
+      "window_start_sec": 27.0,
+      "window_end_sec": 29.0,
+      "label": "No speaker change",
+      "change_probability": 0.306498
+    },
+    {
+      "time_sec": 28.5,
+      "window_start_sec": 27.5,
+      "window_end_sec": 29.5,
+      "label": "No speaker change",
+      "change_probability": 0.310811
+    },
+    {
+      "time_sec": 29.0,
+      "window_start_sec": 28.0,
+      "window_end_sec": 30.0,
+      "label": "No speaker change",
+      "change_probability": 0.32286
+    },
+    {
+      "time_sec": 29.5,
+      "window_start_sec": 28.5,
+      "window_end_sec": 30.5,
+      "label": "No speaker change",
+      "change_probability": 0.311873
+    },
+    {
+      "time_sec": 30.0,
+      "window_start_sec": 29.0,
+      "window_end_sec": 31.0,
+      "label": "No speaker change",
+      "change_probability": 0.310062
+    },
+    {
+      "time_sec": 30.5,
+      "window_start_sec": 29.5,
+      "window_end_sec": 31.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.346199
+    },
+    {
+      "time_sec": 31.0,
+      "window_start_sec": 30.0,
+      "window_end_sec": 32.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.431777
+    },
+    {
+      "time_sec": 31.5,
+      "window_start_sec": 30.5,
+      "window_end_sec": 32.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.487132
+    },
+    {
+      "time_sec": 32.0,
+      "window_start_sec": 31.0,
+      "window_end_sec": 33.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.609768
+    },
+    {
+      "time_sec": 32.5,
+      "window_start_sec": 31.5,
+      "window_end_sec": 33.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.62262
+    },
+    {
+      "time_sec": 33.0,
+      "window_start_sec": 32.0,
+      "window_end_sec": 34.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.655417
+    },
+    {
+      "time_sec": 33.5,
+      "window_start_sec": 32.5,
+      "window_end_sec": 34.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.611338
+    },
+    {
+      "time_sec": 34.0,
+      "window_start_sec": 33.0,
+      "window_end_sec": 35.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.560159
+    },
+    {
+      "time_sec": 34.5,
+      "window_start_sec": 33.5,
+      "window_end_sec": 35.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.511423
+    },
+    {
+      "time_sec": 35.0,
+      "window_start_sec": 34.0,
+      "window_end_sec": 36.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.511706
+    },
+    {
+      "time_sec": 35.5,
+      "window_start_sec": 34.5,
+      "window_end_sec": 36.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.483751
+    },
+    {
+      "time_sec": 36.0,
+      "window_start_sec": 35.0,
+      "window_end_sec": 37.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.460638
+    },
+    {
+      "time_sec": 36.5,
+      "window_start_sec": 35.5,
+      "window_end_sec": 37.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.390322
+    },
+    {
+      "time_sec": 37.0,
+      "window_start_sec": 36.0,
+      "window_end_sec": 38.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.359973
+    },
+    {
+      "time_sec": 37.5,
+      "window_start_sec": 36.5,
+      "window_end_sec": 38.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.358527
+    },
+    {
+      "time_sec": 38.0,
+      "window_start_sec": 37.0,
+      "window_end_sec": 39.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.426
+    },
+    {
+      "time_sec": 38.5,
+      "window_start_sec": 37.5,
+      "window_end_sec": 39.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.482702
+    },
+    {
+      "time_sec": 39.0,
+      "window_start_sec": 38.0,
+      "window_end_sec": 40.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.505416
+    },
+    {
+      "time_sec": 39.5,
+      "window_start_sec": 38.5,
+      "window_end_sec": 40.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.548614
+    },
+    {
+      "time_sec": 40.0,
+      "window_start_sec": 39.0,
+      "window_end_sec": 41.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.585144
+    },
+    {
+      "time_sec": 40.5,
+      "window_start_sec": 39.5,
+      "window_end_sec": 41.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.576037
+    },
+    {
+      "time_sec": 41.0,
+      "window_start_sec": 40.0,
+      "window_end_sec": 42.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.485647
+    },
+    {
+      "time_sec": 41.5,
+      "window_start_sec": 40.5,
+      "window_end_sec": 42.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.389178
+    },
+    {
+      "time_sec": 42.0,
+      "window_start_sec": 41.0,
+      "window_end_sec": 43.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.3434
+    },
+    {
+      "time_sec": 42.5,
+      "window_start_sec": 41.5,
+      "window_end_sec": 43.5,
+      "label": "No speaker change",
+      "change_probability": 0.328679
+    },
+    {
+      "time_sec": 43.0,
+      "window_start_sec": 42.0,
+      "window_end_sec": 44.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.365799
+    },
+    {
+      "time_sec": 43.5,
+      "window_start_sec": 42.5,
+      "window_end_sec": 44.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.385807
+    },
+    {
+      "time_sec": 44.0,
+      "window_start_sec": 43.0,
+      "window_end_sec": 45.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.462411
+    },
+    {
+      "time_sec": 44.5,
+      "window_start_sec": 43.5,
+      "window_end_sec": 45.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.53023
+    },
+    {
+      "time_sec": 45.0,
+      "window_start_sec": 44.0,
+      "window_end_sec": 46.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.559654
+    },
+    {
+      "time_sec": 45.5,
+      "window_start_sec": 44.5,
+      "window_end_sec": 46.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.538162
+    },
+    {
+      "time_sec": 46.0,
+      "window_start_sec": 45.0,
+      "window_end_sec": 47.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.555475
+    },
+    {
+      "time_sec": 46.5,
+      "window_start_sec": 45.5,
+      "window_end_sec": 47.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.604995
+    },
+    {
+      "time_sec": 47.0,
+      "window_start_sec": 46.0,
+      "window_end_sec": 48.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.571361
+    },
+    {
+      "time_sec": 47.5,
+      "window_start_sec": 46.5,
+      "window_end_sec": 48.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.628046
+    },
+    {
+      "time_sec": 48.0,
+      "window_start_sec": 47.0,
+      "window_end_sec": 49.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.60898
+    },
+    {
+      "time_sec": 48.5,
+      "window_start_sec": 47.5,
+      "window_end_sec": 49.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.523019
+    },
+    {
+      "time_sec": 49.0,
+      "window_start_sec": 48.0,
+      "window_end_sec": 50.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.54572
+    },
+    {
+      "time_sec": 49.5,
+      "window_start_sec": 48.5,
+      "window_end_sec": 50.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.401915
+    },
+    {
+      "time_sec": 50.0,
+      "window_start_sec": 49.0,
+      "window_end_sec": 51.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.387862
+    },
+    {
+      "time_sec": 50.5,
+      "window_start_sec": 49.5,
+      "window_end_sec": 51.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.38237
+    },
+    {
+      "time_sec": 51.0,
+      "window_start_sec": 50.0,
+      "window_end_sec": 52.0,
+      "label": "No speaker change",
+      "change_probability": 0.322904
+    },
+    {
+      "time_sec": 51.5,
+      "window_start_sec": 50.5,
+      "window_end_sec": 52.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.341193
+    },
+    {
+      "time_sec": 52.0,
+      "window_start_sec": 51.0,
+      "window_end_sec": 53.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.35038
+    },
+    {
+      "time_sec": 52.5,
+      "window_start_sec": 51.5,
+      "window_end_sec": 53.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.349334
+    },
+    {
+      "time_sec": 53.0,
+      "window_start_sec": 52.0,
+      "window_end_sec": 54.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.354622
+    },
+    {
+      "time_sec": 53.5,
+      "window_start_sec": 52.5,
+      "window_end_sec": 54.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.384101
+    },
+    {
+      "time_sec": 54.0,
+      "window_start_sec": 53.0,
+      "window_end_sec": 55.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.479486
+    },
+    {
+      "time_sec": 54.5,
+      "window_start_sec": 53.5,
+      "window_end_sec": 55.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.532668
+    },
+    {
+      "time_sec": 55.0,
+      "window_start_sec": 54.0,
+      "window_end_sec": 56.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.599451
+    },
+    {
+      "time_sec": 55.5,
+      "window_start_sec": 54.5,
+      "window_end_sec": 56.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.551282
+    },
+    {
+      "time_sec": 56.0,
+      "window_start_sec": 55.0,
+      "window_end_sec": 57.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.557906
+    },
+    {
+      "time_sec": 56.5,
+      "window_start_sec": 55.5,
+      "window_end_sec": 57.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.505368
+    },
+    {
+      "time_sec": 57.0,
+      "window_start_sec": 56.0,
+      "window_end_sec": 58.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.470431
+    },
+    {
+      "time_sec": 57.5,
+      "window_start_sec": 56.5,
+      "window_end_sec": 58.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.377343
+    },
+    {
+      "time_sec": 58.0,
+      "window_start_sec": 57.0,
+      "window_end_sec": 59.0,
+      "label": "No speaker change",
+      "change_probability": 0.339861
+    },
+    {
+      "time_sec": 58.5,
+      "window_start_sec": 57.5,
+      "window_end_sec": 59.5,
+      "label": "No speaker change",
+      "change_probability": 0.324459
+    },
+    {
+      "time_sec": 59.0,
+      "window_start_sec": 58.0,
+      "window_end_sec": 60.0,
+      "label": "No speaker change",
+      "change_probability": 0.330222
+    },
+    {
+      "time_sec": 59.5,
+      "window_start_sec": 58.5,
+      "window_end_sec": 60.5,
+      "label": "No speaker change",
+      "change_probability": 0.33507
+    },
+    {
+      "time_sec": 60.0,
+      "window_start_sec": 59.0,
+      "window_end_sec": 61.0,
+      "label": "No speaker change",
+      "change_probability": 0.330154
+    },
+    {
+      "time_sec": 60.5,
+      "window_start_sec": 59.5,
+      "window_end_sec": 61.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.348204
+    },
+    {
+      "time_sec": 61.0,
+      "window_start_sec": 60.0,
+      "window_end_sec": 62.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.34679
+    },
+    {
+      "time_sec": 61.5,
+      "window_start_sec": 60.5,
+      "window_end_sec": 62.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.368321
+    },
+    {
+      "time_sec": 62.0,
+      "window_start_sec": 61.0,
+      "window_end_sec": 63.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.353474
+    },
+    {
+      "time_sec": 62.5,
+      "window_start_sec": 61.5,
+      "window_end_sec": 63.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.344988
+    },
+    {
+      "time_sec": 63.0,
+      "window_start_sec": 62.0,
+      "window_end_sec": 64.0,
+      "label": "No speaker change",
+      "change_probability": 0.340567
+    },
+    {
+      "time_sec": 63.5,
+      "window_start_sec": 62.5,
+      "window_end_sec": 64.5,
+      "label": "No speaker change",
+      "change_probability": 0.324859
+    },
+    {
+      "time_sec": 64.0,
+      "window_start_sec": 63.0,
+      "window_end_sec": 65.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.354009
+    },
+    {
+      "time_sec": 64.5,
+      "window_start_sec": 63.5,
+      "window_end_sec": 65.5,
+      "label": "No speaker change",
+      "change_probability": 0.320243
+    },
+    {
+      "time_sec": 65.0,
+      "window_start_sec": 64.0,
+      "window_end_sec": 66.0,
+      "label": "No speaker change",
+      "change_probability": 0.316962
+    },
+    {
+      "time_sec": 65.5,
+      "window_start_sec": 64.5,
+      "window_end_sec": 66.5,
+      "label": "No speaker change",
+      "change_probability": 0.333742
+    },
+    {
+      "time_sec": 66.0,
+      "window_start_sec": 65.0,
+      "window_end_sec": 67.0,
+      "label": "No speaker change",
+      "change_probability": 0.328269
+    },
+    {
+      "time_sec": 66.5,
+      "window_start_sec": 65.5,
+      "window_end_sec": 67.5,
+      "label": "No speaker change",
+      "change_probability": 0.327769
+    },
+    {
+      "time_sec": 67.0,
+      "window_start_sec": 66.0,
+      "window_end_sec": 68.0,
+      "label": "No speaker change",
+      "change_probability": 0.315111
+    },
+    {
+      "time_sec": 67.5,
+      "window_start_sec": 66.5,
+      "window_end_sec": 68.5,
+      "label": "No speaker change",
+      "change_probability": 0.309607
+    },
+    {
+      "time_sec": 68.0,
+      "window_start_sec": 67.0,
+      "window_end_sec": 69.0,
+      "label": "No speaker change",
+      "change_probability": 0.305539
+    },
+    {
+      "time_sec": 68.5,
+      "window_start_sec": 67.5,
+      "window_end_sec": 69.5,
+      "label": "No speaker change",
+      "change_probability": 0.321344
+    },
+    {
+      "time_sec": 69.0,
+      "window_start_sec": 68.0,
+      "window_end_sec": 70.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.355652
+    },
+    {
+      "time_sec": 69.5,
+      "window_start_sec": 68.5,
+      "window_end_sec": 70.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.387195
+    },
+    {
+      "time_sec": 70.0,
+      "window_start_sec": 69.0,
+      "window_end_sec": 71.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.43925
+    },
+    {
+      "time_sec": 70.5,
+      "window_start_sec": 69.5,
+      "window_end_sec": 71.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.52481
+    },
+    {
+      "time_sec": 71.0,
+      "window_start_sec": 70.0,
+      "window_end_sec": 72.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.558381
+    },
+    {
+      "time_sec": 71.5,
+      "window_start_sec": 70.5,
+      "window_end_sec": 72.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.54238
+    },
+    {
+      "time_sec": 72.0,
+      "window_start_sec": 71.0,
+      "window_end_sec": 73.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.589013
+    },
+    {
+      "time_sec": 72.5,
+      "window_start_sec": 71.5,
+      "window_end_sec": 73.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.549708
+    },
+    {
+      "time_sec": 73.0,
+      "window_start_sec": 72.0,
+      "window_end_sec": 74.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.506371
+    },
+    {
+      "time_sec": 73.5,
+      "window_start_sec": 72.5,
+      "window_end_sec": 74.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.425678
+    },
+    {
+      "time_sec": 74.0,
+      "window_start_sec": 73.0,
+      "window_end_sec": 75.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.355388
+    },
+    {
+      "time_sec": 74.5,
+      "window_start_sec": 73.5,
+      "window_end_sec": 75.5,
+      "label": "No speaker change",
+      "change_probability": 0.320625
+    },
+    {
+      "time_sec": 75.0,
+      "window_start_sec": 74.0,
+      "window_end_sec": 76.0,
+      "label": "No speaker change",
+      "change_probability": 0.311023
+    },
+    {
+      "time_sec": 75.5,
+      "window_start_sec": 74.5,
+      "window_end_sec": 76.5,
+      "label": "No speaker change",
+      "change_probability": 0.313885
+    },
+    {
+      "time_sec": 76.0,
+      "window_start_sec": 75.0,
+      "window_end_sec": 77.0,
+      "label": "No speaker change",
+      "change_probability": 0.318004
+    },
+    {
+      "time_sec": 76.5,
+      "window_start_sec": 75.5,
+      "window_end_sec": 77.5,
+      "label": "No speaker change",
+      "change_probability": 0.30585
+    },
+    {
+      "time_sec": 77.0,
+      "window_start_sec": 76.0,
+      "window_end_sec": 78.0,
+      "label": "No speaker change",
+      "change_probability": 0.324223
+    },
+    {
+      "time_sec": 77.5,
+      "window_start_sec": 76.5,
+      "window_end_sec": 78.5,
+      "label": "No speaker change",
+      "change_probability": 0.317521
+    },
+    {
+      "time_sec": 78.0,
+      "window_start_sec": 77.0,
+      "window_end_sec": 79.0,
+      "label": "No speaker change",
+      "change_probability": 0.327044
+    },
+    {
+      "time_sec": 78.5,
+      "window_start_sec": 77.5,
+      "window_end_sec": 79.5,
+      "label": "No speaker change",
+      "change_probability": 0.315277
+    },
+    {
+      "time_sec": 79.0,
+      "window_start_sec": 78.0,
+      "window_end_sec": 80.0,
+      "label": "No speaker change",
+      "change_probability": 0.317659
+    },
+    {
+      "time_sec": 79.5,
+      "window_start_sec": 78.5,
+      "window_end_sec": 80.5,
+      "label": "No speaker change",
+      "change_probability": 0.328051
+    },
+    {
+      "time_sec": 80.0,
+      "window_start_sec": 79.0,
+      "window_end_sec": 81.0,
+      "label": "No speaker change",
+      "change_probability": 0.332492
+    },
+    {
+      "time_sec": 80.5,
+      "window_start_sec": 79.5,
+      "window_end_sec": 81.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.384779
+    },
+    {
+      "time_sec": 81.0,
+      "window_start_sec": 80.0,
+      "window_end_sec": 82.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.436756
+    },
+    {
+      "time_sec": 81.5,
+      "window_start_sec": 80.5,
+      "window_end_sec": 82.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.487029
+    },
+    {
+      "time_sec": 82.0,
+      "window_start_sec": 81.0,
+      "window_end_sec": 83.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.505186
+    },
+    {
+      "time_sec": 82.5,
+      "window_start_sec": 81.5,
+      "window_end_sec": 83.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.507797
+    },
+    {
+      "time_sec": 83.0,
+      "window_start_sec": 82.0,
+      "window_end_sec": 84.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.535174
+    },
+    {
+      "time_sec": 83.5,
+      "window_start_sec": 82.5,
+      "window_end_sec": 84.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.569742
+    },
+    {
+      "time_sec": 84.0,
+      "window_start_sec": 83.0,
+      "window_end_sec": 85.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.585285
+    },
+    {
+      "time_sec": 84.5,
+      "window_start_sec": 83.5,
+      "window_end_sec": 85.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.62647
+    },
+    {
+      "time_sec": 85.0,
+      "window_start_sec": 84.0,
+      "window_end_sec": 86.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.571554
+    },
+    {
+      "time_sec": 85.5,
+      "window_start_sec": 84.5,
+      "window_end_sec": 86.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.512642
+    },
+    {
+      "time_sec": 86.0,
+      "window_start_sec": 85.0,
+      "window_end_sec": 87.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.481152
+    },
+    {
+      "time_sec": 86.5,
+      "window_start_sec": 85.5,
+      "window_end_sec": 87.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.508764
+    },
+    {
+      "time_sec": 87.0,
+      "window_start_sec": 86.0,
+      "window_end_sec": 88.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.512945
+    },
+    {
+      "time_sec": 87.5,
+      "window_start_sec": 86.5,
+      "window_end_sec": 88.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.503719
+    },
+    {
+      "time_sec": 88.0,
+      "window_start_sec": 87.0,
+      "window_end_sec": 89.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.48143
+    },
+    {
+      "time_sec": 88.5,
+      "window_start_sec": 87.5,
+      "window_end_sec": 89.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.471771
+    },
+    {
+      "time_sec": 89.0,
+      "window_start_sec": 88.0,
+      "window_end_sec": 90.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.450558
+    },
+    {
+      "time_sec": 89.5,
+      "window_start_sec": 88.5,
+      "window_end_sec": 90.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.452885
+    },
+    {
+      "time_sec": 90.0,
+      "window_start_sec": 89.0,
+      "window_end_sec": 91.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.498195
+    },
+    {
+      "time_sec": 90.5,
+      "window_start_sec": 89.5,
+      "window_end_sec": 91.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.523897
+    },
+    {
+      "time_sec": 91.0,
+      "window_start_sec": 90.0,
+      "window_end_sec": 92.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.540891
+    },
+    {
+      "time_sec": 91.5,
+      "window_start_sec": 90.5,
+      "window_end_sec": 92.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.515686
+    },
+    {
+      "time_sec": 92.0,
+      "window_start_sec": 91.0,
+      "window_end_sec": 93.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.546868
+    },
+    {
+      "time_sec": 92.5,
+      "window_start_sec": 91.5,
+      "window_end_sec": 93.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.585209
+    },
+    {
+      "time_sec": 93.0,
+      "window_start_sec": 92.0,
+      "window_end_sec": 94.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.609342
+    },
+    {
+      "time_sec": 93.5,
+      "window_start_sec": 92.5,
+      "window_end_sec": 94.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.546284
+    },
+    {
+      "time_sec": 94.0,
+      "window_start_sec": 93.0,
+      "window_end_sec": 95.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.4328
+    },
+    {
+      "time_sec": 94.5,
+      "window_start_sec": 93.5,
+      "window_end_sec": 95.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.365363
+    },
+    {
+      "time_sec": 95.0,
+      "window_start_sec": 94.0,
+      "window_end_sec": 96.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.367904
+    },
+    {
+      "time_sec": 95.5,
+      "window_start_sec": 94.5,
+      "window_end_sec": 96.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.403356
+    },
+    {
+      "time_sec": 96.0,
+      "window_start_sec": 95.0,
+      "window_end_sec": 97.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.401855
+    },
+    {
+      "time_sec": 96.5,
+      "window_start_sec": 95.5,
+      "window_end_sec": 97.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.396025
+    },
+    {
+      "time_sec": 97.0,
+      "window_start_sec": 96.0,
+      "window_end_sec": 98.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.380523
+    },
+    {
+      "time_sec": 97.5,
+      "window_start_sec": 96.5,
+      "window_end_sec": 98.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.399943
+    },
+    {
+      "time_sec": 98.0,
+      "window_start_sec": 97.0,
+      "window_end_sec": 99.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.44908
+    },
+    {
+      "time_sec": 98.5,
+      "window_start_sec": 97.5,
+      "window_end_sec": 99.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.511533
+    },
+    {
+      "time_sec": 99.0,
+      "window_start_sec": 98.0,
+      "window_end_sec": 100.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.525361
+    },
+    {
+      "time_sec": 99.5,
+      "window_start_sec": 98.5,
+      "window_end_sec": 100.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.513862
+    },
+    {
+      "time_sec": 100.0,
+      "window_start_sec": 99.0,
+      "window_end_sec": 101.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.520702
+    },
+    {
+      "time_sec": 100.5,
+      "window_start_sec": 99.5,
+      "window_end_sec": 101.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.467288
+    },
+    {
+      "time_sec": 101.0,
+      "window_start_sec": 100.0,
+      "window_end_sec": 102.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.406161
+    },
+    {
+      "time_sec": 101.5,
+      "window_start_sec": 100.5,
+      "window_end_sec": 102.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.352185
+    },
+    {
+      "time_sec": 102.0,
+      "window_start_sec": 101.0,
+      "window_end_sec": 103.0,
+      "label": "No speaker change",
+      "change_probability": 0.333939
+    },
+    {
+      "time_sec": 102.5,
+      "window_start_sec": 101.5,
+      "window_end_sec": 103.5,
+      "label": "No speaker change",
+      "change_probability": 0.311822
+    },
+    {
+      "time_sec": 103.0,
+      "window_start_sec": 102.0,
+      "window_end_sec": 104.0,
+      "label": "No speaker change",
+      "change_probability": 0.32446
+    },
+    {
+      "time_sec": 103.5,
+      "window_start_sec": 102.5,
+      "window_end_sec": 104.5,
+      "label": "No speaker change",
+      "change_probability": 0.31806
+    },
+    {
+      "time_sec": 104.0,
+      "window_start_sec": 103.0,
+      "window_end_sec": 105.0,
+      "label": "No speaker change",
+      "change_probability": 0.31628
+    },
+    {
+      "time_sec": 104.5,
+      "window_start_sec": 103.5,
+      "window_end_sec": 105.5,
+      "label": "No speaker change",
+      "change_probability": 0.317962
+    },
+    {
+      "time_sec": 105.0,
+      "window_start_sec": 104.0,
+      "window_end_sec": 106.0,
+      "label": "No speaker change",
+      "change_probability": 0.321535
+    },
+    {
+      "time_sec": 105.5,
+      "window_start_sec": 104.5,
+      "window_end_sec": 106.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.345779
+    },
+    {
+      "time_sec": 106.0,
+      "window_start_sec": 105.0,
+      "window_end_sec": 107.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.364457
+    },
+    {
+      "time_sec": 106.5,
+      "window_start_sec": 105.5,
+      "window_end_sec": 107.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.34719
+    },
+    {
+      "time_sec": 107.0,
+      "window_start_sec": 106.0,
+      "window_end_sec": 108.0,
+      "label": "No speaker change",
+      "change_probability": 0.33656
+    },
+    {
+      "time_sec": 107.5,
+      "window_start_sec": 106.5,
+      "window_end_sec": 108.5,
+      "label": "No speaker change",
+      "change_probability": 0.330318
+    },
+    {
+      "time_sec": 108.0,
+      "window_start_sec": 107.0,
+      "window_end_sec": 109.0,
+      "label": "No speaker change",
+      "change_probability": 0.338481
+    },
+    {
+      "time_sec": 108.5,
+      "window_start_sec": 107.5,
+      "window_end_sec": 109.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.342774
+    },
+    {
+      "time_sec": 109.0,
+      "window_start_sec": 108.0,
+      "window_end_sec": 110.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.356881
+    },
+    {
+      "time_sec": 109.5,
+      "window_start_sec": 108.5,
+      "window_end_sec": 110.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.375893
+    },
+    {
+      "time_sec": 110.0,
+      "window_start_sec": 109.0,
+      "window_end_sec": 111.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.439861
+    },
+    {
+      "time_sec": 110.5,
+      "window_start_sec": 109.5,
+      "window_end_sec": 111.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.539056
+    },
+    {
+      "time_sec": 111.0,
+      "window_start_sec": 110.0,
+      "window_end_sec": 112.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.562852
+    },
+    {
+      "time_sec": 111.5,
+      "window_start_sec": 110.5,
+      "window_end_sec": 112.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.547925
+    },
+    {
+      "time_sec": 112.0,
+      "window_start_sec": 111.0,
+      "window_end_sec": 113.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.488038
+    },
+    {
+      "time_sec": 112.5,
+      "window_start_sec": 111.5,
+      "window_end_sec": 113.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.544923
+    },
+    {
+      "time_sec": 113.0,
+      "window_start_sec": 112.0,
+      "window_end_sec": 114.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.565405
+    },
+    {
+      "time_sec": 113.5,
+      "window_start_sec": 112.5,
+      "window_end_sec": 114.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.536899
+    },
+    {
+      "time_sec": 114.0,
+      "window_start_sec": 113.0,
+      "window_end_sec": 115.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.606086
+    },
+    {
+      "time_sec": 114.5,
+      "window_start_sec": 113.5,
+      "window_end_sec": 115.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.673656
+    },
+    {
+      "time_sec": 115.0,
+      "window_start_sec": 114.0,
+      "window_end_sec": 116.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.594326
+    },
+    {
+      "time_sec": 115.5,
+      "window_start_sec": 114.5,
+      "window_end_sec": 116.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.482563
+    },
+    {
+      "time_sec": 116.0,
+      "window_start_sec": 115.0,
+      "window_end_sec": 117.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.350441
+    },
+    {
+      "time_sec": 116.5,
+      "window_start_sec": 115.5,
+      "window_end_sec": 117.5,
+      "label": "No speaker change",
+      "change_probability": 0.319183
+    },
+    {
+      "time_sec": 117.0,
+      "window_start_sec": 116.0,
+      "window_end_sec": 118.0,
+      "label": "No speaker change",
+      "change_probability": 0.313426
+    },
+    {
+      "time_sec": 117.5,
+      "window_start_sec": 116.5,
+      "window_end_sec": 118.5,
+      "label": "No speaker change",
+      "change_probability": 0.327418
+    },
+    {
+      "time_sec": 118.0,
+      "window_start_sec": 117.0,
+      "window_end_sec": 119.0,
+      "label": "No speaker change",
+      "change_probability": 0.315002
+    },
+    {
+      "time_sec": 118.5,
+      "window_start_sec": 117.5,
+      "window_end_sec": 119.5,
+      "label": "No speaker change",
+      "change_probability": 0.307359
+    },
+    {
+      "time_sec": 119.0,
+      "window_start_sec": 118.0,
+      "window_end_sec": 120.0,
+      "label": "No speaker change",
+      "change_probability": 0.309504
+    },
+    {
+      "time_sec": 119.5,
+      "window_start_sec": 118.5,
+      "window_end_sec": 120.5,
+      "label": "No speaker change",
+      "change_probability": 0.32388
+    },
+    {
+      "time_sec": 120.0,
+      "window_start_sec": 119.0,
+      "window_end_sec": 121.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.343632
+    },
+    {
+      "time_sec": 120.5,
+      "window_start_sec": 119.5,
+      "window_end_sec": 121.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.43519
+    },
+    {
+      "time_sec": 121.0,
+      "window_start_sec": 120.0,
+      "window_end_sec": 122.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.375995
+    },
+    {
+      "time_sec": 121.5,
+      "window_start_sec": 120.5,
+      "window_end_sec": 122.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.388776
+    },
+    {
+      "time_sec": 122.0,
+      "window_start_sec": 121.0,
+      "window_end_sec": 123.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.379496
+    },
+    {
+      "time_sec": 122.5,
+      "window_start_sec": 121.5,
+      "window_end_sec": 123.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.367382
+    },
+    {
+      "time_sec": 123.0,
+      "window_start_sec": 122.0,
+      "window_end_sec": 124.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.357475
+    },
+    {
+      "time_sec": 123.5,
+      "window_start_sec": 122.5,
+      "window_end_sec": 124.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.399263
+    },
+    {
+      "time_sec": 124.0,
+      "window_start_sec": 123.0,
+      "window_end_sec": 125.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.38329
+    },
+    {
+      "time_sec": 124.5,
+      "window_start_sec": 123.5,
+      "window_end_sec": 125.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.380266
+    },
+    {
+      "time_sec": 125.0,
+      "window_start_sec": 124.0,
+      "window_end_sec": 126.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.357063
+    },
+    {
+      "time_sec": 125.5,
+      "window_start_sec": 124.5,
+      "window_end_sec": 126.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.348682
+    },
+    {
+      "time_sec": 126.0,
+      "window_start_sec": 125.0,
+      "window_end_sec": 127.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.354022
+    },
+    {
+      "time_sec": 126.5,
+      "window_start_sec": 125.5,
+      "window_end_sec": 127.5,
+      "label": "No speaker change",
+      "change_probability": 0.336671
+    },
+    {
+      "time_sec": 127.0,
+      "window_start_sec": 126.0,
+      "window_end_sec": 128.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.341935
+    },
+    {
+      "time_sec": 127.5,
+      "window_start_sec": 126.5,
+      "window_end_sec": 128.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.381435
+    },
+    {
+      "time_sec": 128.0,
+      "window_start_sec": 127.0,
+      "window_end_sec": 129.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.394033
+    },
+    {
+      "time_sec": 128.5,
+      "window_start_sec": 127.5,
+      "window_end_sec": 129.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.400857
+    },
+    {
+      "time_sec": 129.0,
+      "window_start_sec": 128.0,
+      "window_end_sec": 130.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.420828
+    },
+    {
+      "time_sec": 129.5,
+      "window_start_sec": 128.5,
+      "window_end_sec": 130.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.471568
+    },
+    {
+      "time_sec": 130.0,
+      "window_start_sec": 129.0,
+      "window_end_sec": 131.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.476873
+    },
+    {
+      "time_sec": 130.5,
+      "window_start_sec": 129.5,
+      "window_end_sec": 131.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.445043
+    },
+    {
+      "time_sec": 131.0,
+      "window_start_sec": 130.0,
+      "window_end_sec": 132.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.40188
+    },
+    {
+      "time_sec": 131.5,
+      "window_start_sec": 130.5,
+      "window_end_sec": 132.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.423659
+    },
+    {
+      "time_sec": 132.0,
+      "window_start_sec": 131.0,
+      "window_end_sec": 133.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.487434
+    },
+    {
+      "time_sec": 132.5,
+      "window_start_sec": 131.5,
+      "window_end_sec": 133.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.524696
+    },
+    {
+      "time_sec": 133.0,
+      "window_start_sec": 132.0,
+      "window_end_sec": 134.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.481512
+    },
+    {
+      "time_sec": 133.5,
+      "window_start_sec": 132.5,
+      "window_end_sec": 134.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.435183
+    },
+    {
+      "time_sec": 134.0,
+      "window_start_sec": 133.0,
+      "window_end_sec": 135.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.397742
+    },
+    {
+      "time_sec": 134.5,
+      "window_start_sec": 133.5,
+      "window_end_sec": 135.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.373031
+    },
+    {
+      "time_sec": 135.0,
+      "window_start_sec": 134.0,
+      "window_end_sec": 136.0,
+      "label": "No speaker change",
+      "change_probability": 0.327149
+    },
+    {
+      "time_sec": 135.5,
+      "window_start_sec": 134.5,
+      "window_end_sec": 136.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.341587
+    },
+    {
+      "time_sec": 136.0,
+      "window_start_sec": 135.0,
+      "window_end_sec": 137.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.363202
+    },
+    {
+      "time_sec": 136.5,
+      "window_start_sec": 135.5,
+      "window_end_sec": 137.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.373121
+    },
+    {
+      "time_sec": 137.0,
+      "window_start_sec": 136.0,
+      "window_end_sec": 138.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.382574
+    },
+    {
+      "time_sec": 137.5,
+      "window_start_sec": 136.5,
+      "window_end_sec": 138.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.426879
+    },
+    {
+      "time_sec": 138.0,
+      "window_start_sec": 137.0,
+      "window_end_sec": 139.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.39587
+    },
+    {
+      "time_sec": 138.5,
+      "window_start_sec": 137.5,
+      "window_end_sec": 139.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.368899
+    },
+    {
+      "time_sec": 139.0,
+      "window_start_sec": 138.0,
+      "window_end_sec": 140.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.343402
+    },
+    {
+      "time_sec": 139.5,
+      "window_start_sec": 138.5,
+      "window_end_sec": 140.5,
+      "label": "No speaker change",
+      "change_probability": 0.340468
+    },
+    {
+      "time_sec": 140.0,
+      "window_start_sec": 139.0,
+      "window_end_sec": 141.0,
+      "label": "No speaker change",
+      "change_probability": 0.327671
+    },
+    {
+      "time_sec": 140.5,
+      "window_start_sec": 139.5,
+      "window_end_sec": 141.5,
+      "label": "No speaker change",
+      "change_probability": 0.338126
+    },
+    {
+      "time_sec": 141.0,
+      "window_start_sec": 140.0,
+      "window_end_sec": 142.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.341535
+    },
+    {
+      "time_sec": 141.5,
+      "window_start_sec": 140.5,
+      "window_end_sec": 142.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.341523
+    },
+    {
+      "time_sec": 142.0,
+      "window_start_sec": 141.0,
+      "window_end_sec": 143.0,
+      "label": "No speaker change",
+      "change_probability": 0.337022
+    },
+    {
+      "time_sec": 142.5,
+      "window_start_sec": 141.5,
+      "window_end_sec": 143.5,
+      "label": "No speaker change",
+      "change_probability": 0.33406
+    },
+    {
+      "time_sec": 143.0,
+      "window_start_sec": 142.0,
+      "window_end_sec": 144.0,
+      "label": "No speaker change",
+      "change_probability": 0.334147
+    },
+    {
+      "time_sec": 143.5,
+      "window_start_sec": 142.5,
+      "window_end_sec": 144.5,
+      "label": "No speaker change",
+      "change_probability": 0.324321
+    },
+    {
+      "time_sec": 144.0,
+      "window_start_sec": 143.0,
+      "window_end_sec": 145.0,
+      "label": "No speaker change",
+      "change_probability": 0.323364
+    },
+    {
+      "time_sec": 144.5,
+      "window_start_sec": 143.5,
+      "window_end_sec": 145.5,
+      "label": "No speaker change",
+      "change_probability": 0.31748
+    },
+    {
+      "time_sec": 145.0,
+      "window_start_sec": 144.0,
+      "window_end_sec": 146.0,
+      "label": "No speaker change",
+      "change_probability": 0.315417
+    },
+    {
+      "time_sec": 145.5,
+      "window_start_sec": 144.5,
+      "window_end_sec": 146.5,
+      "label": "No speaker change",
+      "change_probability": 0.332192
+    },
+    {
+      "time_sec": 146.0,
+      "window_start_sec": 145.0,
+      "window_end_sec": 147.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.376039
+    },
+    {
+      "time_sec": 146.5,
+      "window_start_sec": 145.5,
+      "window_end_sec": 147.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.468543
+    },
+    {
+      "time_sec": 147.0,
+      "window_start_sec": 146.0,
+      "window_end_sec": 148.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.50452
+    },
+    {
+      "time_sec": 147.5,
+      "window_start_sec": 146.5,
+      "window_end_sec": 148.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.546418
+    },
+    {
+      "time_sec": 148.0,
+      "window_start_sec": 147.0,
+      "window_end_sec": 149.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.504809
+    },
+    {
+      "time_sec": 148.5,
+      "window_start_sec": 147.5,
+      "window_end_sec": 149.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.545282
+    },
+    {
+      "time_sec": 149.0,
+      "window_start_sec": 148.0,
+      "window_end_sec": 150.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.512407
+    },
+    {
+      "time_sec": 149.5,
+      "window_start_sec": 148.5,
+      "window_end_sec": 150.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.454438
+    },
+    {
+      "time_sec": 150.0,
+      "window_start_sec": 149.0,
+      "window_end_sec": 151.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.385049
+    },
+    {
+      "time_sec": 150.5,
+      "window_start_sec": 149.5,
+      "window_end_sec": 151.5,
+      "label": "No speaker change",
+      "change_probability": 0.312114
+    },
+    {
+      "time_sec": 151.0,
+      "window_start_sec": 150.0,
+      "window_end_sec": 152.0,
+      "label": "No speaker change",
+      "change_probability": 0.307471
+    },
+    {
+      "time_sec": 151.5,
+      "window_start_sec": 150.5,
+      "window_end_sec": 152.5,
+      "label": "No speaker change",
+      "change_probability": 0.316921
+    },
+    {
+      "time_sec": 152.0,
+      "window_start_sec": 151.0,
+      "window_end_sec": 153.0,
+      "label": "No speaker change",
+      "change_probability": 0.329516
+    },
+    {
+      "time_sec": 152.5,
+      "window_start_sec": 151.5,
+      "window_end_sec": 153.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.369522
+    },
+    {
+      "time_sec": 153.0,
+      "window_start_sec": 152.0,
+      "window_end_sec": 154.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.425707
+    },
+    {
+      "time_sec": 153.5,
+      "window_start_sec": 152.5,
+      "window_end_sec": 154.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.478523
+    },
+    {
+      "time_sec": 154.0,
+      "window_start_sec": 153.0,
+      "window_end_sec": 155.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.518962
+    },
+    {
+      "time_sec": 154.5,
+      "window_start_sec": 153.5,
+      "window_end_sec": 155.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.540655
+    },
+    {
+      "time_sec": 155.0,
+      "window_start_sec": 154.0,
+      "window_end_sec": 156.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.544235
+    },
+    {
+      "time_sec": 155.5,
+      "window_start_sec": 154.5,
+      "window_end_sec": 156.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.521643
+    },
+    {
+      "time_sec": 156.0,
+      "window_start_sec": 155.0,
+      "window_end_sec": 157.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.457556
+    },
+    {
+      "time_sec": 156.5,
+      "window_start_sec": 155.5,
+      "window_end_sec": 157.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.399336
+    },
+    {
+      "time_sec": 157.0,
+      "window_start_sec": 156.0,
+      "window_end_sec": 158.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.36307
+    },
+    {
+      "time_sec": 157.5,
+      "window_start_sec": 156.5,
+      "window_end_sec": 158.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.354358
+    },
+    {
+      "time_sec": 158.0,
+      "window_start_sec": 157.0,
+      "window_end_sec": 159.0,
+      "label": "No speaker change",
+      "change_probability": 0.340099
+    },
+    {
+      "time_sec": 158.5,
+      "window_start_sec": 157.5,
+      "window_end_sec": 159.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.34778
+    },
+    {
+      "time_sec": 159.0,
+      "window_start_sec": 158.0,
+      "window_end_sec": 160.0,
+      "label": "No speaker change",
+      "change_probability": 0.337559
+    },
+    {
+      "time_sec": 159.5,
+      "window_start_sec": 158.5,
+      "window_end_sec": 160.5,
+      "label": "No speaker change",
+      "change_probability": 0.34001
+    },
+    {
+      "time_sec": 160.0,
+      "window_start_sec": 159.0,
+      "window_end_sec": 161.0,
+      "label": "No speaker change",
+      "change_probability": 0.338826
+    },
+    {
+      "time_sec": 160.5,
+      "window_start_sec": 159.5,
+      "window_end_sec": 161.5,
+      "label": "No speaker change",
+      "change_probability": 0.317315
+    },
+    {
+      "time_sec": 161.0,
+      "window_start_sec": 160.0,
+      "window_end_sec": 162.0,
+      "label": "No speaker change",
+      "change_probability": 0.331355
+    },
+    {
+      "time_sec": 161.5,
+      "window_start_sec": 160.5,
+      "window_end_sec": 162.5,
+      "label": "No speaker change",
+      "change_probability": 0.317893
+    },
+    {
+      "time_sec": 162.0,
+      "window_start_sec": 161.0,
+      "window_end_sec": 163.0,
+      "label": "No speaker change",
+      "change_probability": 0.327703
+    },
+    {
+      "time_sec": 162.5,
+      "window_start_sec": 161.5,
+      "window_end_sec": 163.5,
+      "label": "No speaker change",
+      "change_probability": 0.321781
+    },
+    {
+      "time_sec": 163.0,
+      "window_start_sec": 162.0,
+      "window_end_sec": 164.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.343527
+    },
+    {
+      "time_sec": 163.5,
+      "window_start_sec": 162.5,
+      "window_end_sec": 164.5,
+      "label": "No speaker change",
+      "change_probability": 0.341147
+    },
+    {
+      "time_sec": 164.0,
+      "window_start_sec": 163.0,
+      "window_end_sec": 165.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.342253
+    },
+    {
+      "time_sec": 164.5,
+      "window_start_sec": 163.5,
+      "window_end_sec": 165.5,
+      "label": "No speaker change",
+      "change_probability": 0.339737
+    },
+    {
+      "time_sec": 165.0,
+      "window_start_sec": 164.0,
+      "window_end_sec": 166.0,
+      "label": "No speaker change",
+      "change_probability": 0.314163
+    },
+    {
+      "time_sec": 165.5,
+      "window_start_sec": 164.5,
+      "window_end_sec": 166.5,
+      "label": "No speaker change",
+      "change_probability": 0.334724
+    },
+    {
+      "time_sec": 166.0,
+      "window_start_sec": 165.0,
+      "window_end_sec": 167.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.383843
+    },
+    {
+      "time_sec": 166.5,
+      "window_start_sec": 165.5,
+      "window_end_sec": 167.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.402247
+    },
+    {
+      "time_sec": 167.0,
+      "window_start_sec": 166.0,
+      "window_end_sec": 168.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.401599
+    },
+    {
+      "time_sec": 167.5,
+      "window_start_sec": 166.5,
+      "window_end_sec": 168.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.390386
+    },
+    {
+      "time_sec": 168.0,
+      "window_start_sec": 167.0,
+      "window_end_sec": 169.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.37395
+    },
+    {
+      "time_sec": 168.5,
+      "window_start_sec": 167.5,
+      "window_end_sec": 169.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.356934
+    },
+    {
+      "time_sec": 169.0,
+      "window_start_sec": 168.0,
+      "window_end_sec": 170.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.344995
+    },
+    {
+      "time_sec": 169.5,
+      "window_start_sec": 168.5,
+      "window_end_sec": 170.5,
+      "label": "No speaker change",
+      "change_probability": 0.328884
+    },
+    {
+      "time_sec": 170.0,
+      "window_start_sec": 169.0,
+      "window_end_sec": 171.0,
+      "label": "No speaker change",
+      "change_probability": 0.340545
+    },
+    {
+      "time_sec": 170.5,
+      "window_start_sec": 169.5,
+      "window_end_sec": 171.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.352318
+    },
+    {
+      "time_sec": 171.0,
+      "window_start_sec": 170.0,
+      "window_end_sec": 172.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.348987
+    },
+    {
+      "time_sec": 171.5,
+      "window_start_sec": 170.5,
+      "window_end_sec": 172.5,
+      "label": "No speaker change",
+      "change_probability": 0.334342
+    },
+    {
+      "time_sec": 172.0,
+      "window_start_sec": 171.0,
+      "window_end_sec": 173.0,
+      "label": "No speaker change",
+      "change_probability": 0.318808
+    },
+    {
+      "time_sec": 172.5,
+      "window_start_sec": 171.5,
+      "window_end_sec": 173.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.351607
+    },
+    {
+      "time_sec": 173.0,
+      "window_start_sec": 172.0,
+      "window_end_sec": 174.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.344444
+    },
+    {
+      "time_sec": 173.5,
+      "window_start_sec": 172.5,
+      "window_end_sec": 174.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.34152
+    },
+    {
+      "time_sec": 174.0,
+      "window_start_sec": 173.0,
+      "window_end_sec": 175.0,
+      "label": "No speaker change",
+      "change_probability": 0.316151
+    },
+    {
+      "time_sec": 174.5,
+      "window_start_sec": 173.5,
+      "window_end_sec": 175.5,
+      "label": "No speaker change",
+      "change_probability": 0.311487
+    },
+    {
+      "time_sec": 175.0,
+      "window_start_sec": 174.0,
+      "window_end_sec": 176.0,
+      "label": "No speaker change",
+      "change_probability": 0.297014
+    },
+    {
+      "time_sec": 175.5,
+      "window_start_sec": 174.5,
+      "window_end_sec": 176.5,
+      "label": "No speaker change",
+      "change_probability": 0.294375
+    },
+    {
+      "time_sec": 176.0,
+      "window_start_sec": 175.0,
+      "window_end_sec": 177.0,
+      "label": "No speaker change",
+      "change_probability": 0.300499
+    },
+    {
+      "time_sec": 176.5,
+      "window_start_sec": 175.5,
+      "window_end_sec": 177.5,
+      "label": "No speaker change",
+      "change_probability": 0.304518
+    },
+    {
+      "time_sec": 177.0,
+      "window_start_sec": 176.0,
+      "window_end_sec": 178.0,
+      "label": "No speaker change",
+      "change_probability": 0.298111
+    },
+    {
+      "time_sec": 177.5,
+      "window_start_sec": 176.5,
+      "window_end_sec": 178.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.342282
+    },
+    {
+      "time_sec": 178.0,
+      "window_start_sec": 177.0,
+      "window_end_sec": 179.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.433329
+    },
+    {
+      "time_sec": 178.5,
+      "window_start_sec": 177.5,
+      "window_end_sec": 179.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.498543
+    },
+    {
+      "time_sec": 179.0,
+      "window_start_sec": 178.0,
+      "window_end_sec": 180.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.536654
+    },
+    {
+      "time_sec": 179.5,
+      "window_start_sec": 178.5,
+      "window_end_sec": 180.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.535612
+    },
+    {
+      "time_sec": 180.0,
+      "window_start_sec": 179.0,
+      "window_end_sec": 181.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.545856
+    },
+    {
+      "time_sec": 180.5,
+      "window_start_sec": 179.5,
+      "window_end_sec": 181.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.546849
+    },
+    {
+      "time_sec": 181.0,
+      "window_start_sec": 180.0,
+      "window_end_sec": 182.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.56532
+    },
+    {
+      "time_sec": 181.5,
+      "window_start_sec": 180.5,
+      "window_end_sec": 182.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.611552
+    },
+    {
+      "time_sec": 182.0,
+      "window_start_sec": 181.0,
+      "window_end_sec": 183.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.629624
+    },
+    {
+      "time_sec": 182.5,
+      "window_start_sec": 181.5,
+      "window_end_sec": 183.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.588441
+    },
+    {
+      "time_sec": 183.0,
+      "window_start_sec": 182.0,
+      "window_end_sec": 184.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.486931
+    },
+    {
+      "time_sec": 183.5,
+      "window_start_sec": 182.5,
+      "window_end_sec": 184.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.390986
+    },
+    {
+      "time_sec": 184.0,
+      "window_start_sec": 183.0,
+      "window_end_sec": 185.0,
+      "label": "No speaker change",
+      "change_probability": 0.328209
+    },
+    {
+      "time_sec": 184.5,
+      "window_start_sec": 183.5,
+      "window_end_sec": 185.5,
+      "label": "No speaker change",
+      "change_probability": 0.317232
+    },
+    {
+      "time_sec": 185.0,
+      "window_start_sec": 184.0,
+      "window_end_sec": 186.0,
+      "label": "No speaker change",
+      "change_probability": 0.324584
+    },
+    {
+      "time_sec": 185.5,
+      "window_start_sec": 184.5,
+      "window_end_sec": 186.5,
+      "label": "No speaker change",
+      "change_probability": 0.322876
+    },
+    {
+      "time_sec": 186.0,
+      "window_start_sec": 185.0,
+      "window_end_sec": 187.0,
+      "label": "No speaker change",
+      "change_probability": 0.316428
+    },
+    {
+      "time_sec": 186.5,
+      "window_start_sec": 185.5,
+      "window_end_sec": 187.5,
+      "label": "No speaker change",
+      "change_probability": 0.326185
+    },
+    {
+      "time_sec": 187.0,
+      "window_start_sec": 186.0,
+      "window_end_sec": 188.0,
+      "label": "No speaker change",
+      "change_probability": 0.313611
+    },
+    {
+      "time_sec": 187.5,
+      "window_start_sec": 186.5,
+      "window_end_sec": 188.5,
+      "label": "No speaker change",
+      "change_probability": 0.315743
+    },
+    {
+      "time_sec": 188.0,
+      "window_start_sec": 187.0,
+      "window_end_sec": 189.0,
+      "label": "No speaker change",
+      "change_probability": 0.313787
+    },
+    {
+      "time_sec": 188.5,
+      "window_start_sec": 187.5,
+      "window_end_sec": 189.5,
+      "label": "No speaker change",
+      "change_probability": 0.302818
+    },
+    {
+      "time_sec": 189.0,
+      "window_start_sec": 188.0,
+      "window_end_sec": 190.0,
+      "label": "No speaker change",
+      "change_probability": 0.315979
+    },
+    {
+      "time_sec": 189.5,
+      "window_start_sec": 188.5,
+      "window_end_sec": 190.5,
+      "label": "No speaker change",
+      "change_probability": 0.306333
+    },
+    {
+      "time_sec": 190.0,
+      "window_start_sec": 189.0,
+      "window_end_sec": 191.0,
+      "label": "No speaker change",
+      "change_probability": 0.314783
+    },
+    {
+      "time_sec": 190.5,
+      "window_start_sec": 189.5,
+      "window_end_sec": 191.5,
+      "label": "No speaker change",
+      "change_probability": 0.311706
+    },
+    {
+      "time_sec": 191.0,
+      "window_start_sec": 190.0,
+      "window_end_sec": 192.0,
+      "label": "No speaker change",
+      "change_probability": 0.313968
+    },
+    {
+      "time_sec": 191.5,
+      "window_start_sec": 190.5,
+      "window_end_sec": 192.5,
+      "label": "No speaker change",
+      "change_probability": 0.312218
+    },
+    {
+      "time_sec": 192.0,
+      "window_start_sec": 191.0,
+      "window_end_sec": 193.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.342456
+    },
+    {
+      "time_sec": 192.5,
+      "window_start_sec": 191.5,
+      "window_end_sec": 193.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.373012
+    },
+    {
+      "time_sec": 193.0,
+      "window_start_sec": 192.0,
+      "window_end_sec": 194.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.43255
+    },
+    {
+      "time_sec": 193.5,
+      "window_start_sec": 192.5,
+      "window_end_sec": 194.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.510682
+    },
+    {
+      "time_sec": 194.0,
+      "window_start_sec": 193.0,
+      "window_end_sec": 195.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.525666
+    },
+    {
+      "time_sec": 194.5,
+      "window_start_sec": 193.5,
+      "window_end_sec": 195.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.434008
+    },
+    {
+      "time_sec": 195.0,
+      "window_start_sec": 194.0,
+      "window_end_sec": 196.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.357997
+    },
+    {
+      "time_sec": 195.5,
+      "window_start_sec": 194.5,
+      "window_end_sec": 196.5,
+      "label": "No speaker change",
+      "change_probability": 0.325828
+    },
+    {
+      "time_sec": 196.0,
+      "window_start_sec": 195.0,
+      "window_end_sec": 197.0,
+      "label": "No speaker change",
+      "change_probability": 0.31681
+    },
+    {
+      "time_sec": 196.5,
+      "window_start_sec": 195.5,
+      "window_end_sec": 197.5,
+      "label": "No speaker change",
+      "change_probability": 0.298395
+    },
+    {
+      "time_sec": 197.0,
+      "window_start_sec": 196.0,
+      "window_end_sec": 198.0,
+      "label": "No speaker change",
+      "change_probability": 0.306234
+    },
+    {
+      "time_sec": 197.5,
+      "window_start_sec": 196.5,
+      "window_end_sec": 198.5,
+      "label": "No speaker change",
+      "change_probability": 0.310358
+    },
+    {
+      "time_sec": 198.0,
+      "window_start_sec": 197.0,
+      "window_end_sec": 199.0,
+      "label": "No speaker change",
+      "change_probability": 0.285791
+    },
+    {
+      "time_sec": 198.5,
+      "window_start_sec": 197.5,
+      "window_end_sec": 199.5,
+      "label": "No speaker change",
+      "change_probability": 0.307439
+    },
+    {
+      "time_sec": 199.0,
+      "window_start_sec": 198.0,
+      "window_end_sec": 200.0,
+      "label": "No speaker change",
+      "change_probability": 0.312294
+    },
+    {
+      "time_sec": 199.5,
+      "window_start_sec": 198.5,
+      "window_end_sec": 200.5,
+      "label": "No speaker change",
+      "change_probability": 0.309669
+    },
+    {
+      "time_sec": 200.0,
+      "window_start_sec": 199.0,
+      "window_end_sec": 201.0,
+      "label": "No speaker change",
+      "change_probability": 0.318107
+    },
+    {
+      "time_sec": 200.5,
+      "window_start_sec": 199.5,
+      "window_end_sec": 201.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.343694
+    },
+    {
+      "time_sec": 201.0,
+      "window_start_sec": 200.0,
+      "window_end_sec": 202.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.423677
+    },
+    {
+      "time_sec": 201.5,
+      "window_start_sec": 200.5,
+      "window_end_sec": 202.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.503382
+    },
+    {
+      "time_sec": 202.0,
+      "window_start_sec": 201.0,
+      "window_end_sec": 203.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.543304
+    },
+    {
+      "time_sec": 202.5,
+      "window_start_sec": 201.5,
+      "window_end_sec": 203.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.551107
+    },
+    {
+      "time_sec": 203.0,
+      "window_start_sec": 202.0,
+      "window_end_sec": 204.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.543209
+    },
+    {
+      "time_sec": 203.5,
+      "window_start_sec": 202.5,
+      "window_end_sec": 204.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.563421
+    },
+    {
+      "time_sec": 204.0,
+      "window_start_sec": 203.0,
+      "window_end_sec": 205.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.536561
+    },
+    {
+      "time_sec": 204.5,
+      "window_start_sec": 203.5,
+      "window_end_sec": 205.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.57938
+    },
+    {
+      "time_sec": 205.0,
+      "window_start_sec": 204.0,
+      "window_end_sec": 206.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.596957
+    },
+    {
+      "time_sec": 205.5,
+      "window_start_sec": 204.5,
+      "window_end_sec": 206.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.519385
+    },
+    {
+      "time_sec": 206.0,
+      "window_start_sec": 205.0,
+      "window_end_sec": 207.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.409085
+    },
+    {
+      "time_sec": 206.5,
+      "window_start_sec": 205.5,
+      "window_end_sec": 207.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.375653
+    },
+    {
+      "time_sec": 207.0,
+      "window_start_sec": 206.0,
+      "window_end_sec": 208.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.358933
+    },
+    {
+      "time_sec": 207.5,
+      "window_start_sec": 206.5,
+      "window_end_sec": 208.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.362857
+    },
+    {
+      "time_sec": 208.0,
+      "window_start_sec": 207.0,
+      "window_end_sec": 209.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.383639
+    },
+    {
+      "time_sec": 208.5,
+      "window_start_sec": 207.5,
+      "window_end_sec": 209.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.423638
+    },
+    {
+      "time_sec": 209.0,
+      "window_start_sec": 208.0,
+      "window_end_sec": 210.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.499304
+    },
+    {
+      "time_sec": 209.5,
+      "window_start_sec": 208.5,
+      "window_end_sec": 210.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.514926
+    },
+    {
+      "time_sec": 210.0,
+      "window_start_sec": 209.0,
+      "window_end_sec": 211.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.500675
+    },
+    {
+      "time_sec": 210.5,
+      "window_start_sec": 209.5,
+      "window_end_sec": 211.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.515933
+    },
+    {
+      "time_sec": 211.0,
+      "window_start_sec": 210.0,
+      "window_end_sec": 212.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.530455
+    },
+    {
+      "time_sec": 211.5,
+      "window_start_sec": 210.5,
+      "window_end_sec": 212.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.514272
+    },
+    {
+      "time_sec": 212.0,
+      "window_start_sec": 211.0,
+      "window_end_sec": 213.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.519398
+    },
+    {
+      "time_sec": 212.5,
+      "window_start_sec": 211.5,
+      "window_end_sec": 213.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.462015
+    },
+    {
+      "time_sec": 213.0,
+      "window_start_sec": 212.0,
+      "window_end_sec": 214.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.418565
+    },
+    {
+      "time_sec": 213.5,
+      "window_start_sec": 212.5,
+      "window_end_sec": 214.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.342628
+    },
+    {
+      "time_sec": 214.0,
+      "window_start_sec": 213.0,
+      "window_end_sec": 215.0,
+      "label": "No speaker change",
+      "change_probability": 0.318817
+    },
+    {
+      "time_sec": 214.5,
+      "window_start_sec": 213.5,
+      "window_end_sec": 215.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.348153
+    },
+    {
+      "time_sec": 215.0,
+      "window_start_sec": 214.0,
+      "window_end_sec": 216.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.381612
+    },
+    {
+      "time_sec": 215.5,
+      "window_start_sec": 214.5,
+      "window_end_sec": 216.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.384684
+    },
+    {
+      "time_sec": 216.0,
+      "window_start_sec": 215.0,
+      "window_end_sec": 217.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.385068
+    },
+    {
+      "time_sec": 216.5,
+      "window_start_sec": 215.5,
+      "window_end_sec": 217.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.363676
+    },
+    {
+      "time_sec": 217.0,
+      "window_start_sec": 216.0,
+      "window_end_sec": 218.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.372227
+    },
+    {
+      "time_sec": 217.5,
+      "window_start_sec": 216.5,
+      "window_end_sec": 218.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.35851
+    },
+    {
+      "time_sec": 218.0,
+      "window_start_sec": 217.0,
+      "window_end_sec": 219.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.368988
+    },
+    {
+      "time_sec": 218.5,
+      "window_start_sec": 217.5,
+      "window_end_sec": 219.5,
+      "label": "No speaker change",
+      "change_probability": 0.330286
+    },
+    {
+      "time_sec": 219.0,
+      "window_start_sec": 218.0,
+      "window_end_sec": 220.0,
+      "label": "No speaker change",
+      "change_probability": 0.304658
+    },
+    {
+      "time_sec": 219.5,
+      "window_start_sec": 218.5,
+      "window_end_sec": 220.5,
+      "label": "No speaker change",
+      "change_probability": 0.308517
+    },
+    {
+      "time_sec": 220.0,
+      "window_start_sec": 219.0,
+      "window_end_sec": 221.0,
+      "label": "No speaker change",
+      "change_probability": 0.306969
+    },
+    {
+      "time_sec": 220.5,
+      "window_start_sec": 219.5,
+      "window_end_sec": 221.5,
+      "label": "No speaker change",
+      "change_probability": 0.318188
+    },
+    {
+      "time_sec": 221.0,
+      "window_start_sec": 220.0,
+      "window_end_sec": 222.0,
+      "label": "No speaker change",
+      "change_probability": 0.319921
+    },
+    {
+      "time_sec": 221.5,
+      "window_start_sec": 220.5,
+      "window_end_sec": 222.5,
+      "label": "No speaker change",
+      "change_probability": 0.305425
+    },
+    {
+      "time_sec": 222.0,
+      "window_start_sec": 221.0,
+      "window_end_sec": 223.0,
+      "label": "No speaker change",
+      "change_probability": 0.308345
+    },
+    {
+      "time_sec": 222.5,
+      "window_start_sec": 221.5,
+      "window_end_sec": 223.5,
+      "label": "No speaker change",
+      "change_probability": 0.306758
+    },
+    {
+      "time_sec": 223.0,
+      "window_start_sec": 222.0,
+      "window_end_sec": 224.0,
+      "label": "No speaker change",
+      "change_probability": 0.33231
+    },
+    {
+      "time_sec": 223.5,
+      "window_start_sec": 222.5,
+      "window_end_sec": 224.5,
+      "label": "No speaker change",
+      "change_probability": 0.320251
+    },
+    {
+      "time_sec": 224.0,
+      "window_start_sec": 223.0,
+      "window_end_sec": 225.0,
+      "label": "No speaker change",
+      "change_probability": 0.320928
+    },
+    {
+      "time_sec": 224.5,
+      "window_start_sec": 223.5,
+      "window_end_sec": 225.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.343911
+    },
+    {
+      "time_sec": 225.0,
+      "window_start_sec": 224.0,
+      "window_end_sec": 226.0,
+      "label": "No speaker change",
+      "change_probability": 0.326388
+    },
+    {
+      "time_sec": 225.5,
+      "window_start_sec": 224.5,
+      "window_end_sec": 226.5,
+      "label": "No speaker change",
+      "change_probability": 0.312389
+    },
+    {
+      "time_sec": 226.0,
+      "window_start_sec": 225.0,
+      "window_end_sec": 227.0,
+      "label": "No speaker change",
+      "change_probability": 0.321268
+    },
+    {
+      "time_sec": 226.5,
+      "window_start_sec": 225.5,
+      "window_end_sec": 227.5,
+      "label": "No speaker change",
+      "change_probability": 0.330709
+    },
+    {
+      "time_sec": 227.0,
+      "window_start_sec": 226.0,
+      "window_end_sec": 228.0,
+      "label": "No speaker change",
+      "change_probability": 0.330906
+    },
+    {
+      "time_sec": 227.5,
+      "window_start_sec": 226.5,
+      "window_end_sec": 228.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.344983
+    },
+    {
+      "time_sec": 228.0,
+      "window_start_sec": 227.0,
+      "window_end_sec": 229.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.361692
+    },
+    {
+      "time_sec": 228.5,
+      "window_start_sec": 227.5,
+      "window_end_sec": 229.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.414204
+    },
+    {
+      "time_sec": 229.0,
+      "window_start_sec": 228.0,
+      "window_end_sec": 230.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.434833
+    },
+    {
+      "time_sec": 229.5,
+      "window_start_sec": 228.5,
+      "window_end_sec": 230.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.459747
+    },
+    {
+      "time_sec": 230.0,
+      "window_start_sec": 229.0,
+      "window_end_sec": 231.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.479841
+    },
+    {
+      "time_sec": 230.5,
+      "window_start_sec": 229.5,
+      "window_end_sec": 231.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.45446
+    },
+    {
+      "time_sec": 231.0,
+      "window_start_sec": 230.0,
+      "window_end_sec": 232.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.399676
+    },
+    {
+      "time_sec": 231.5,
+      "window_start_sec": 230.5,
+      "window_end_sec": 232.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.343733
+    },
+    {
+      "time_sec": 232.0,
+      "window_start_sec": 231.0,
+      "window_end_sec": 233.0,
+      "label": "No speaker change",
+      "change_probability": 0.306459
+    },
+    {
+      "time_sec": 232.5,
+      "window_start_sec": 231.5,
+      "window_end_sec": 233.5,
+      "label": "No speaker change",
+      "change_probability": 0.322401
+    },
+    {
+      "time_sec": 233.0,
+      "window_start_sec": 232.0,
+      "window_end_sec": 234.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.356926
+    },
+    {
+      "time_sec": 233.5,
+      "window_start_sec": 232.5,
+      "window_end_sec": 234.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.427854
+    },
+    {
+      "time_sec": 234.0,
+      "window_start_sec": 233.0,
+      "window_end_sec": 235.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.385714
+    },
+    {
+      "time_sec": 234.5,
+      "window_start_sec": 233.5,
+      "window_end_sec": 235.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.394797
+    },
+    {
+      "time_sec": 235.0,
+      "window_start_sec": 234.0,
+      "window_end_sec": 236.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.383865
+    },
+    {
+      "time_sec": 235.5,
+      "window_start_sec": 234.5,
+      "window_end_sec": 236.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.399401
+    },
+    {
+      "time_sec": 236.0,
+      "window_start_sec": 235.0,
+      "window_end_sec": 237.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.430687
+    },
+    {
+      "time_sec": 236.5,
+      "window_start_sec": 235.5,
+      "window_end_sec": 237.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.386634
+    },
+    {
+      "time_sec": 237.0,
+      "window_start_sec": 236.0,
+      "window_end_sec": 238.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.377186
+    },
+    {
+      "time_sec": 237.5,
+      "window_start_sec": 236.5,
+      "window_end_sec": 238.5,
+      "label": "No speaker change",
+      "change_probability": 0.315763
+    },
+    {
+      "time_sec": 238.0,
+      "window_start_sec": 237.0,
+      "window_end_sec": 239.0,
+      "label": "No speaker change",
+      "change_probability": 0.31757
+    },
+    {
+      "time_sec": 238.5,
+      "window_start_sec": 237.5,
+      "window_end_sec": 239.5,
+      "label": "No speaker change",
+      "change_probability": 0.32914
+    },
+    {
+      "time_sec": 239.0,
+      "window_start_sec": 238.0,
+      "window_end_sec": 240.0,
+      "label": "No speaker change",
+      "change_probability": 0.340297
+    },
+    {
+      "time_sec": 239.5,
+      "window_start_sec": 238.5,
+      "window_end_sec": 240.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.349595
+    },
+    {
+      "time_sec": 240.0,
+      "window_start_sec": 239.0,
+      "window_end_sec": 241.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.377785
+    },
+    {
+      "time_sec": 240.5,
+      "window_start_sec": 239.5,
+      "window_end_sec": 241.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.385229
+    },
+    {
+      "time_sec": 241.0,
+      "window_start_sec": 240.0,
+      "window_end_sec": 242.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.476118
+    },
+    {
+      "time_sec": 241.5,
+      "window_start_sec": 240.5,
+      "window_end_sec": 242.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.519756
+    },
+    {
+      "time_sec": 242.0,
+      "window_start_sec": 241.0,
+      "window_end_sec": 243.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.541685
+    },
+    {
+      "time_sec": 242.5,
+      "window_start_sec": 241.5,
+      "window_end_sec": 243.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.510762
+    },
+    {
+      "time_sec": 243.0,
+      "window_start_sec": 242.0,
+      "window_end_sec": 244.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.473608
+    },
+    {
+      "time_sec": 243.5,
+      "window_start_sec": 242.5,
+      "window_end_sec": 244.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.408432
+    },
+    {
+      "time_sec": 244.0,
+      "window_start_sec": 243.0,
+      "window_end_sec": 245.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.384594
+    },
+    {
+      "time_sec": 244.5,
+      "window_start_sec": 243.5,
+      "window_end_sec": 245.5,
+      "label": "No speaker change",
+      "change_probability": 0.339893
+    },
+    {
+      "time_sec": 245.0,
+      "window_start_sec": 244.0,
+      "window_end_sec": 246.0,
+      "label": "No speaker change",
+      "change_probability": 0.327093
+    },
+    {
+      "time_sec": 245.5,
+      "window_start_sec": 244.5,
+      "window_end_sec": 246.5,
+      "label": "No speaker change",
+      "change_probability": 0.33296
+    },
+    {
+      "time_sec": 246.0,
+      "window_start_sec": 245.0,
+      "window_end_sec": 247.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.37036
+    },
+    {
+      "time_sec": 246.5,
+      "window_start_sec": 245.5,
+      "window_end_sec": 247.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.423703
+    },
+    {
+      "time_sec": 247.0,
+      "window_start_sec": 246.0,
+      "window_end_sec": 248.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.503469
+    },
+    {
+      "time_sec": 247.5,
+      "window_start_sec": 246.5,
+      "window_end_sec": 248.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.562395
+    },
+    {
+      "time_sec": 248.0,
+      "window_start_sec": 247.0,
+      "window_end_sec": 249.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.590076
+    },
+    {
+      "time_sec": 248.5,
+      "window_start_sec": 247.5,
+      "window_end_sec": 249.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.508487
+    },
+    {
+      "time_sec": 249.0,
+      "window_start_sec": 248.0,
+      "window_end_sec": 250.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.505067
+    },
+    {
+      "time_sec": 249.5,
+      "window_start_sec": 248.5,
+      "window_end_sec": 250.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.513326
+    },
+    {
+      "time_sec": 250.0,
+      "window_start_sec": 249.0,
+      "window_end_sec": 251.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.565212
+    },
+    {
+      "time_sec": 250.5,
+      "window_start_sec": 249.5,
+      "window_end_sec": 251.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.610169
+    },
+    {
+      "time_sec": 251.0,
+      "window_start_sec": 250.0,
+      "window_end_sec": 252.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.567857
+    },
+    {
+      "time_sec": 251.5,
+      "window_start_sec": 250.5,
+      "window_end_sec": 252.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.489141
+    },
+    {
+      "time_sec": 252.0,
+      "window_start_sec": 251.0,
+      "window_end_sec": 253.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.465198
+    },
+    {
+      "time_sec": 252.5,
+      "window_start_sec": 251.5,
+      "window_end_sec": 253.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.442625
+    },
+    {
+      "time_sec": 253.0,
+      "window_start_sec": 252.0,
+      "window_end_sec": 254.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.417521
+    },
+    {
+      "time_sec": 253.5,
+      "window_start_sec": 252.5,
+      "window_end_sec": 254.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.368515
+    },
+    {
+      "time_sec": 254.0,
+      "window_start_sec": 253.0,
+      "window_end_sec": 255.0,
+      "label": "No speaker change",
+      "change_probability": 0.330463
+    },
+    {
+      "time_sec": 254.5,
+      "window_start_sec": 253.5,
+      "window_end_sec": 255.5,
+      "label": "No speaker change",
+      "change_probability": 0.320424
+    },
+    {
+      "time_sec": 255.0,
+      "window_start_sec": 254.0,
+      "window_end_sec": 256.0,
+      "label": "No speaker change",
+      "change_probability": 0.320447
+    },
+    {
+      "time_sec": 255.5,
+      "window_start_sec": 254.5,
+      "window_end_sec": 256.5,
+      "label": "No speaker change",
+      "change_probability": 0.309616
+    },
+    {
+      "time_sec": 256.0,
+      "window_start_sec": 255.0,
+      "window_end_sec": 257.0,
+      "label": "No speaker change",
+      "change_probability": 0.313112
+    },
+    {
+      "time_sec": 256.5,
+      "window_start_sec": 255.5,
+      "window_end_sec": 257.5,
+      "label": "No speaker change",
+      "change_probability": 0.311379
+    },
+    {
+      "time_sec": 257.0,
+      "window_start_sec": 256.0,
+      "window_end_sec": 258.0,
+      "label": "No speaker change",
+      "change_probability": 0.306978
+    },
+    {
+      "time_sec": 257.5,
+      "window_start_sec": 256.5,
+      "window_end_sec": 258.5,
+      "label": "No speaker change",
+      "change_probability": 0.317118
+    },
+    {
+      "time_sec": 258.0,
+      "window_start_sec": 257.0,
+      "window_end_sec": 259.0,
+      "label": "No speaker change",
+      "change_probability": 0.310866
+    },
+    {
+      "time_sec": 258.5,
+      "window_start_sec": 257.5,
+      "window_end_sec": 259.5,
+      "label": "No speaker change",
+      "change_probability": 0.309506
+    },
+    {
+      "time_sec": 259.0,
+      "window_start_sec": 258.0,
+      "window_end_sec": 260.0,
+      "label": "No speaker change",
+      "change_probability": 0.323441
+    },
+    {
+      "time_sec": 259.5,
+      "window_start_sec": 258.5,
+      "window_end_sec": 260.5,
+      "label": "No speaker change",
+      "change_probability": 0.329426
+    },
+    {
+      "time_sec": 260.0,
+      "window_start_sec": 259.0,
+      "window_end_sec": 261.0,
+      "label": "No speaker change",
+      "change_probability": 0.325509
+    },
+    {
+      "time_sec": 260.5,
+      "window_start_sec": 259.5,
+      "window_end_sec": 261.5,
+      "label": "No speaker change",
+      "change_probability": 0.327107
+    },
+    {
+      "time_sec": 261.0,
+      "window_start_sec": 260.0,
+      "window_end_sec": 262.0,
+      "label": "No speaker change",
+      "change_probability": 0.314285
+    },
+    {
+      "time_sec": 261.5,
+      "window_start_sec": 260.5,
+      "window_end_sec": 262.5,
+      "label": "No speaker change",
+      "change_probability": 0.323371
+    },
+    {
+      "time_sec": 262.0,
+      "window_start_sec": 261.0,
+      "window_end_sec": 263.0,
+      "label": "No speaker change",
+      "change_probability": 0.316157
+    },
+    {
+      "time_sec": 262.5,
+      "window_start_sec": 261.5,
+      "window_end_sec": 263.5,
+      "label": "No speaker change",
+      "change_probability": 0.302465
+    },
+    {
+      "time_sec": 263.0,
+      "window_start_sec": 262.0,
+      "window_end_sec": 264.0,
+      "label": "No speaker change",
+      "change_probability": 0.299385
+    },
+    {
+      "time_sec": 263.5,
+      "window_start_sec": 262.5,
+      "window_end_sec": 264.5,
+      "label": "No speaker change",
+      "change_probability": 0.309652
+    },
+    {
+      "time_sec": 264.0,
+      "window_start_sec": 263.0,
+      "window_end_sec": 265.0,
+      "label": "No speaker change",
+      "change_probability": 0.321583
+    },
+    {
+      "time_sec": 264.5,
+      "window_start_sec": 263.5,
+      "window_end_sec": 265.5,
+      "label": "No speaker change",
+      "change_probability": 0.328567
+    },
+    {
+      "time_sec": 265.0,
+      "window_start_sec": 264.0,
+      "window_end_sec": 266.0,
+      "label": "No speaker change",
+      "change_probability": 0.328701
+    },
+    {
+      "time_sec": 265.5,
+      "window_start_sec": 264.5,
+      "window_end_sec": 266.5,
+      "label": "No speaker change",
+      "change_probability": 0.337803
+    },
+    {
+      "time_sec": 266.0,
+      "window_start_sec": 265.0,
+      "window_end_sec": 267.0,
+      "label": "No speaker change",
+      "change_probability": 0.332719
+    },
+    {
+      "time_sec": 266.5,
+      "window_start_sec": 265.5,
+      "window_end_sec": 267.5,
+      "label": "No speaker change",
+      "change_probability": 0.332176
+    },
+    {
+      "time_sec": 267.0,
+      "window_start_sec": 266.0,
+      "window_end_sec": 268.0,
+      "label": "No speaker change",
+      "change_probability": 0.324381
+    },
+    {
+      "time_sec": 267.5,
+      "window_start_sec": 266.5,
+      "window_end_sec": 268.5,
+      "label": "No speaker change",
+      "change_probability": 0.312668
+    },
+    {
+      "time_sec": 268.0,
+      "window_start_sec": 267.0,
+      "window_end_sec": 269.0,
+      "label": "No speaker change",
+      "change_probability": 0.340821
+    },
+    {
+      "time_sec": 268.5,
+      "window_start_sec": 267.5,
+      "window_end_sec": 269.5,
+      "label": "No speaker change",
+      "change_probability": 0.328176
+    },
+    {
+      "time_sec": 269.0,
+      "window_start_sec": 268.0,
+      "window_end_sec": 270.0,
+      "label": "No speaker change",
+      "change_probability": 0.323137
+    },
+    {
+      "time_sec": 269.5,
+      "window_start_sec": 268.5,
+      "window_end_sec": 270.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.341383
+    },
+    {
+      "time_sec": 270.0,
+      "window_start_sec": 269.0,
+      "window_end_sec": 271.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.371828
+    },
+    {
+      "time_sec": 270.5,
+      "window_start_sec": 269.5,
+      "window_end_sec": 271.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.419036
+    },
+    {
+      "time_sec": 271.0,
+      "window_start_sec": 270.0,
+      "window_end_sec": 272.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.489789
+    },
+    {
+      "time_sec": 271.5,
+      "window_start_sec": 270.5,
+      "window_end_sec": 272.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.536842
+    },
+    {
+      "time_sec": 272.0,
+      "window_start_sec": 271.0,
+      "window_end_sec": 273.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.506903
+    },
+    {
+      "time_sec": 272.5,
+      "window_start_sec": 271.5,
+      "window_end_sec": 273.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.525652
+    },
+    {
+      "time_sec": 273.0,
+      "window_start_sec": 272.0,
+      "window_end_sec": 274.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.469498
+    },
+    {
+      "time_sec": 273.5,
+      "window_start_sec": 272.5,
+      "window_end_sec": 274.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.426378
+    },
+    {
+      "time_sec": 274.0,
+      "window_start_sec": 273.0,
+      "window_end_sec": 275.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.394947
+    },
+    {
+      "time_sec": 274.5,
+      "window_start_sec": 273.5,
+      "window_end_sec": 275.5,
+      "label": "No speaker change",
+      "change_probability": 0.338537
+    },
+    {
+      "time_sec": 275.0,
+      "window_start_sec": 274.0,
+      "window_end_sec": 276.0,
+      "label": "No speaker change",
+      "change_probability": 0.309495
+    },
+    {
+      "time_sec": 275.5,
+      "window_start_sec": 274.5,
+      "window_end_sec": 276.5,
+      "label": "No speaker change",
+      "change_probability": 0.302023
+    },
+    {
+      "time_sec": 276.0,
+      "window_start_sec": 275.0,
+      "window_end_sec": 277.0,
+      "label": "No speaker change",
+      "change_probability": 0.309864
+    },
+    {
+      "time_sec": 276.5,
+      "window_start_sec": 275.5,
+      "window_end_sec": 277.5,
+      "label": "No speaker change",
+      "change_probability": 0.308571
+    },
+    {
+      "time_sec": 277.0,
+      "window_start_sec": 276.0,
+      "window_end_sec": 278.0,
+      "label": "No speaker change",
+      "change_probability": 0.308824
+    },
+    {
+      "time_sec": 277.5,
+      "window_start_sec": 276.5,
+      "window_end_sec": 278.5,
+      "label": "No speaker change",
+      "change_probability": 0.309298
+    },
+    {
+      "time_sec": 278.0,
+      "window_start_sec": 277.0,
+      "window_end_sec": 279.0,
+      "label": "No speaker change",
+      "change_probability": 0.324625
+    },
+    {
+      "time_sec": 278.5,
+      "window_start_sec": 277.5,
+      "window_end_sec": 279.5,
+      "label": "No speaker change",
+      "change_probability": 0.305991
+    },
+    {
+      "time_sec": 279.0,
+      "window_start_sec": 278.0,
+      "window_end_sec": 280.0,
+      "label": "No speaker change",
+      "change_probability": 0.337089
+    },
+    {
+      "time_sec": 279.5,
+      "window_start_sec": 278.5,
+      "window_end_sec": 280.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.381961
+    },
+    {
+      "time_sec": 280.0,
+      "window_start_sec": 279.0,
+      "window_end_sec": 281.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.459101
+    },
+    {
+      "time_sec": 280.5,
+      "window_start_sec": 279.5,
+      "window_end_sec": 281.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.468632
+    },
+    {
+      "time_sec": 281.0,
+      "window_start_sec": 280.0,
+      "window_end_sec": 282.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.492875
+    },
+    {
+      "time_sec": 281.5,
+      "window_start_sec": 280.5,
+      "window_end_sec": 282.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.438052
+    },
+    {
+      "time_sec": 282.0,
+      "window_start_sec": 281.0,
+      "window_end_sec": 283.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.370522
+    },
+    {
+      "time_sec": 282.5,
+      "window_start_sec": 281.5,
+      "window_end_sec": 283.5,
+      "label": "No speaker change",
+      "change_probability": 0.340257
+    },
+    {
+      "time_sec": 283.0,
+      "window_start_sec": 282.0,
+      "window_end_sec": 284.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.346088
+    },
+    {
+      "time_sec": 283.5,
+      "window_start_sec": 282.5,
+      "window_end_sec": 284.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.35409
+    },
+    {
+      "time_sec": 284.0,
+      "window_start_sec": 283.0,
+      "window_end_sec": 285.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.348016
+    },
+    {
+      "time_sec": 284.5,
+      "window_start_sec": 283.5,
+      "window_end_sec": 285.5,
+      "label": "No speaker change",
+      "change_probability": 0.332145
+    },
+    {
+      "time_sec": 285.0,
+      "window_start_sec": 284.0,
+      "window_end_sec": 286.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.36134
+    },
+    {
+      "time_sec": 285.5,
+      "window_start_sec": 284.5,
+      "window_end_sec": 286.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.40345
+    },
+    {
+      "time_sec": 286.0,
+      "window_start_sec": 285.0,
+      "window_end_sec": 287.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.448105
+    },
+    {
+      "time_sec": 286.5,
+      "window_start_sec": 285.5,
+      "window_end_sec": 287.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.512965
+    },
+    {
+      "time_sec": 287.0,
+      "window_start_sec": 286.0,
+      "window_end_sec": 288.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.539943
+    },
+    {
+      "time_sec": 287.5,
+      "window_start_sec": 286.5,
+      "window_end_sec": 288.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.524667
+    },
+    {
+      "time_sec": 288.0,
+      "window_start_sec": 287.0,
+      "window_end_sec": 289.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.447899
+    },
+    {
+      "time_sec": 288.5,
+      "window_start_sec": 287.5,
+      "window_end_sec": 289.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.460934
+    },
+    {
+      "time_sec": 289.0,
+      "window_start_sec": 288.0,
+      "window_end_sec": 290.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.403029
+    },
+    {
+      "time_sec": 289.5,
+      "window_start_sec": 288.5,
+      "window_end_sec": 290.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.407696
+    },
+    {
+      "time_sec": 290.0,
+      "window_start_sec": 289.0,
+      "window_end_sec": 291.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.423888
+    },
+    {
+      "time_sec": 290.5,
+      "window_start_sec": 289.5,
+      "window_end_sec": 291.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.412864
+    },
+    {
+      "time_sec": 291.0,
+      "window_start_sec": 290.0,
+      "window_end_sec": 292.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.391438
+    },
+    {
+      "time_sec": 291.5,
+      "window_start_sec": 290.5,
+      "window_end_sec": 292.5,
+      "label": "No speaker change",
+      "change_probability": 0.34095
+    },
+    {
+      "time_sec": 292.0,
+      "window_start_sec": 291.0,
+      "window_end_sec": 293.0,
+      "label": "No speaker change",
+      "change_probability": 0.309122
+    },
+    {
+      "time_sec": 292.5,
+      "window_start_sec": 291.5,
+      "window_end_sec": 293.5,
+      "label": "No speaker change",
+      "change_probability": 0.301465
+    },
+    {
+      "time_sec": 293.0,
+      "window_start_sec": 292.0,
+      "window_end_sec": 294.0,
+      "label": "No speaker change",
+      "change_probability": 0.303698
+    },
+    {
+      "time_sec": 293.5,
+      "window_start_sec": 292.5,
+      "window_end_sec": 294.5,
+      "label": "No speaker change",
+      "change_probability": 0.308064
+    },
+    {
+      "time_sec": 294.0,
+      "window_start_sec": 293.0,
+      "window_end_sec": 295.0,
+      "label": "No speaker change",
+      "change_probability": 0.302406
+    },
+    {
+      "time_sec": 294.5,
+      "window_start_sec": 293.5,
+      "window_end_sec": 295.5,
+      "label": "No speaker change",
+      "change_probability": 0.313252
+    },
+    {
+      "time_sec": 295.0,
+      "window_start_sec": 294.0,
+      "window_end_sec": 296.0,
+      "label": "No speaker change",
+      "change_probability": 0.308428
+    },
+    {
+      "time_sec": 295.5,
+      "window_start_sec": 294.5,
+      "window_end_sec": 296.5,
+      "label": "No speaker change",
+      "change_probability": 0.318485
+    },
+    {
+      "time_sec": 296.0,
+      "window_start_sec": 295.0,
+      "window_end_sec": 297.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.368914
+    },
+    {
+      "time_sec": 296.5,
+      "window_start_sec": 295.5,
+      "window_end_sec": 297.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.413089
+    },
+    {
+      "time_sec": 297.0,
+      "window_start_sec": 296.0,
+      "window_end_sec": 298.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.455143
+    },
+    {
+      "time_sec": 297.5,
+      "window_start_sec": 296.5,
+      "window_end_sec": 298.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.476542
+    },
+    {
+      "time_sec": 298.0,
+      "window_start_sec": 297.0,
+      "window_end_sec": 299.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.514822
+    },
+    {
+      "time_sec": 298.5,
+      "window_start_sec": 297.5,
+      "window_end_sec": 299.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.519233
+    },
+    {
+      "time_sec": 299.0,
+      "window_start_sec": 298.0,
+      "window_end_sec": 300.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.587673
+    },
+    {
+      "time_sec": 299.5,
+      "window_start_sec": 298.5,
+      "window_end_sec": 300.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.549421
+    },
+    {
+      "time_sec": 300.0,
+      "window_start_sec": 299.0,
+      "window_end_sec": 301.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.505514
+    },
+    {
+      "time_sec": 300.5,
+      "window_start_sec": 299.5,
+      "window_end_sec": 301.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.435592
+    },
+    {
+      "time_sec": 301.0,
+      "window_start_sec": 300.0,
+      "window_end_sec": 302.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.447504
+    },
+    {
+      "time_sec": 301.5,
+      "window_start_sec": 300.5,
+      "window_end_sec": 302.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.441415
+    },
+    {
+      "time_sec": 302.0,
+      "window_start_sec": 301.0,
+      "window_end_sec": 303.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.451799
+    },
+    {
+      "time_sec": 302.5,
+      "window_start_sec": 301.5,
+      "window_end_sec": 303.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.441679
+    },
+    {
+      "time_sec": 303.0,
+      "window_start_sec": 302.0,
+      "window_end_sec": 304.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.500916
+    },
+    {
+      "time_sec": 303.5,
+      "window_start_sec": 302.5,
+      "window_end_sec": 304.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.481507
+    },
+    {
+      "time_sec": 304.0,
+      "window_start_sec": 303.0,
+      "window_end_sec": 305.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.433897
+    },
+    {
+      "time_sec": 304.5,
+      "window_start_sec": 303.5,
+      "window_end_sec": 305.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.428377
+    },
+    {
+      "time_sec": 305.0,
+      "window_start_sec": 304.0,
+      "window_end_sec": 306.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.416179
+    },
+    {
+      "time_sec": 305.5,
+      "window_start_sec": 304.5,
+      "window_end_sec": 306.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.408208
+    },
+    {
+      "time_sec": 306.0,
+      "window_start_sec": 305.0,
+      "window_end_sec": 307.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.409938
+    },
+    {
+      "time_sec": 306.5,
+      "window_start_sec": 305.5,
+      "window_end_sec": 307.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.378121
+    },
+    {
+      "time_sec": 307.0,
+      "window_start_sec": 306.0,
+      "window_end_sec": 308.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.437266
+    },
+    {
+      "time_sec": 307.5,
+      "window_start_sec": 306.5,
+      "window_end_sec": 308.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.478728
+    },
+    {
+      "time_sec": 308.0,
+      "window_start_sec": 307.0,
+      "window_end_sec": 309.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.459873
+    },
+    {
+      "time_sec": 308.5,
+      "window_start_sec": 307.5,
+      "window_end_sec": 309.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.408402
+    },
+    {
+      "time_sec": 309.0,
+      "window_start_sec": 308.0,
+      "window_end_sec": 310.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.383141
+    },
+    {
+      "time_sec": 309.5,
+      "window_start_sec": 308.5,
+      "window_end_sec": 310.5,
+      "label": "Possible speaker change",
+      "change_probability": 0.362925
+    },
+    {
+      "time_sec": 310.0,
+      "window_start_sec": 309.0,
+      "window_end_sec": 311.0,
+      "label": "Possible speaker change",
+      "change_probability": 0.355974
+    },
+    {
+      "time_sec": 310.5,
+      "window_start_sec": 309.5,
+      "window_end_sec": 311.5,
+      "label": "No speaker change",
+      "change_probability": 0.323042
+    },
+    {
+      "time_sec": 311.0,
+      "window_start_sec": 310.0,
+      "window_end_sec": 312.0,
+      "label": "No speaker change",
+      "change_probability": 0.289511
+    },
+    {
+      "time_sec": 311.5,
+      "window_start_sec": 310.5,
+      "window_end_sec": 312.5,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 312.0,
+      "window_start_sec": 311.0,
+      "window_end_sec": 313.0,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 312.5,
+      "window_start_sec": 311.5,
+      "window_end_sec": 313.5,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 313.0,
+      "window_start_sec": 312.0,
+      "window_end_sec": 314.0,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 313.5,
+      "window_start_sec": 312.5,
+      "window_end_sec": 314.5,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 314.0,
+      "window_start_sec": 313.0,
+      "window_end_sec": 315.0,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 314.5,
+      "window_start_sec": 313.5,
+      "window_end_sec": 315.5,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 315.0,
+      "window_start_sec": 314.0,
+      "window_end_sec": 316.0,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 315.5,
+      "window_start_sec": 314.5,
+      "window_end_sec": 316.5,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 316.0,
+      "window_start_sec": 315.0,
+      "window_end_sec": 317.0,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 316.5,
+      "window_start_sec": 315.5,
+      "window_end_sec": 317.5,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 317.0,
+      "window_start_sec": 316.0,
+      "window_end_sec": 318.0,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 317.5,
+      "window_start_sec": 316.5,
+      "window_end_sec": 318.5,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 318.0,
+      "window_start_sec": 317.0,
+      "window_end_sec": 319.0,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 318.5,
+      "window_start_sec": 317.5,
+      "window_end_sec": 319.5,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 319.0,
+      "window_start_sec": 318.0,
+      "window_end_sec": 320.0,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    },
+    {
+      "time_sec": 319.5,
+      "window_start_sec": 318.5,
+      "window_end_sec": 320.5,
+      "label": "No speaker change",
+      "change_probability": 0.294677
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "source_model": "speechbrain/spkrec-ecapa-voxceleb",
+  "training_meeting": "ES2002b",
+  "validation_method": "GroupShuffleSplit by region_id",
+  "evaluation_meeting": "ES2002a",
+  "same_speakers_across_meetings": true,
+  "speaker_to_id": {
+    "A": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2108787377077651,
+      "validation_loss": 0.10626009283065431,
+      "validation_accuracy": 0.9830508474576272,
+      "validation_macro_f1": 0.9818243703199455
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.952407778251738e-09,
+      "validation_loss": 0.10791576975462326,
+      "validation_accuracy": 0.9830508474576272,
+      "validation_macro_f1": 0.9818243703199455
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.217521002066828e-09,
+      "validation_loss": 0.10822675917333485,
+      "validation_accuracy": 0.9830508474576272,
+      "validation_macro_f1": 0.9818243703199455
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.9305134297271735e-09,
+      "validation_loss": 0.10856012895761899,
+      "validation_accuracy": 0.9830508474576272,
+      "validation_macro_f1": 0.9818243703199455
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.1261331792104665e-09,
+      "validation_loss": 0.10877226558965963,
+      "validation_accuracy": 0.9830508474576272,
+      "validation_macro_f1": 0.9818243703199455
+    }
+  ],
+  "heldout_ES2002a": {
+    "loss": 0.09681424854514376,
+    "accuracy": 0.9945945945945946,
+    "macro_f1": 0.9828792435376856,
+    "confusion_matrix": [
+      [
+        26,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        188,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        11,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        143
+      ]
+    ]
+  },
+  "note": "Closed-set four-speaker classification. ES2002a contains the same four identities as ES2002b; this is not unseen-speaker generalization or a direct diarization metric."
+}
