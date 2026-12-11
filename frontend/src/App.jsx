@@ -796,7 +796,7 @@ function App() {
                     DATA COLLECTION / DIARIZATION
                   </div>
 
-                  <h1>TARANG</h1>
+                  <h1>-</h1>
 
                   <p>
                     Turn long-form recordings into clean, speaker-labelled
@@ -1745,7 +1745,7 @@ function App() {
           )}
 
           <footer className="page-footer">
-            <span>© 2026 TARANG · Audio Annotation Studio</span>
+            <span>© 2026 - · Audio Annotation Studio</span>
             <span>
               <Headphones size={14} />
               Built for speech data collection
