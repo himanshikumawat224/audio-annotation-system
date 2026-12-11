@@ -1,94 +1,174 @@
-# TARANG  — Audio Annotation Studio (React + FastAPI)
+# TARANG – Audio Annotation Studio
 
-A React frontend and Python API adaptation of the supplied Streamlit annotation workflow.
+A web-based audio annotation platform built using **React, FastAPI, and WaveSurfer.js**. TARANG provides an interface for importing audio, navigating waveforms, manually annotating speech segments, and exporting annotations in JSON format.
 
-## What is included
+## Features
 
-- YouTube URL import using `yt-dlp` on the Python backend.
-- Download the original imported YouTube or uploaded audio from the active recording card (the original source, not the compressed waveform copy).
-- Local audio upload (WAV, MP3, M4A, FLAC, OGG, WebM, OPUS).
-- Backend FFmpeg conversion to mono, 16 kHz MP3 for waveform processing. The original source file is preserved.
-- 10-minute waveform sections, generated on demand by the backend so long recordings do not need to be rendered as one large waveform.
-- Drag-to-select waveform regions using WaveSurfer.js Regions plugin.
-- Collapsible left navigation rail to give the editor more room.
-- Wider waveform workspace with a taller waveform display and a compact annotation inspector.
-- Annotation task selector with manual modes for speaker diarization, speaker-change marking, VAD (speech/non-speech), transcription, emotion, overlapping speech, and non-speech sound events.
-- Task-specific annotation fields and JSON export that preserves the selected task and its labels.
-- Speaker A–D labels, annotation list, search, deletion, and JSON export.
-- Annotation timestamps are stored as seconds relative to the full recording, including selections made in later chunks.
+- Import audio using YouTube URLs.
+- Upload local audio files (WAV, MP3, M4A, FLAC, OGG, WebM, OPUS).
+- Convert audio to mono, 16 kHz MP3 for waveform processing while preserving the original source.
+- Navigate long recordings using automatically generated 10-minute waveform sections.
+- Select audio regions using WaveSurfer.js.
+- Annotate speech using multiple annotation tasks:
+  - Speaker diarization
+  - Speaker-change marking
+  - Voice Activity Detection (VAD)
+  - Transcription
+  - Emotion annotation
+  - Overlapping speech
+  - Non-speech sound events
+- Assign Speaker A–D labels.
+- Search, review, and delete annotations.
+- Export annotations as JSON with timestamps relative to the complete recording.
+
+## Technology Stack
+
+| Component | Technology |
+|---|---|
+| Frontend | React, JavaScript, CSS |
+| Backend | Python, FastAPI |
+| Waveform visualization | WaveSurfer.js |
+| Audio processing | FFmpeg |
+| YouTube import | yt-dlp |
+| Development server | Vite |
+
+## Project Structure
+
+```text
+audio-annotation-system/
+├── backend/
+│   ├── api.py
+│   ├── list_models.py
+│   └── requirements.txt
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── DataCollection.jsx
+│   │   ├── main.jsx
+│   │   └── styles.css
+│   ├── package.json
+│   └── index.html
+├── .gitignore
+├── README.md
+├── run_backend.bat
+└── run_frontend.bat
+```
 
 ## Requirements
 
 - Python 3.10 or newer
-- Node.js 20 or newer (Node 22 is fine)
-- Internet access for YouTube imports
+- Node.js 20 or newer
+- Internet connection for YouTube imports
+- FFmpeg
 
-## 1. Start the backend (Python API)
+## Installation and Setup
 
-Open a terminal in the `backend` folder:
+### 1. Clone the repository
 
-```powershell
+```bash
+git clone https://github.com/himanshikumawat224/audio-annotation-system.git
+cd audio-annotation-system
+```
+
+### 2. Start the backend
+
+Open a terminal:
+
+```bash
 cd backend
 python -m venv .venv
+```
+
+Activate the virtual environment on Windows:
+
+```powershell
 .\.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
 python -m pip install -r requirements.txt
+```
+
+Start FastAPI:
+
+```bash
 python -m uvicorn api:app --reload --host 127.0.0.1 --port 8000
 ```
 
-On Windows, if PowerShell blocks activation, either run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` once in that terminal and activate again, or skip activation and use the Python interpreter where the requirements were installed.
+Backend health check:
 
-The API health check is `http://localhost:8000/api/health`.
+`http://localhost:8000/api/health`
 
-## 2. Start the React frontend
+### 3. Start the frontend
 
-Open a **second** terminal in the `frontend` folder:
+Open a second terminal:
 
-```powershell
+```bash
 cd frontend
 npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite (normally `http://localhost:5173`). Keep both terminals running while using the app.
+Open the local URL provided by Vite, normally:
 
-## 3. Use the app
+`http://localhost:5173`
 
-1. Import audio from a YouTube URL or choose a local file.
-2. Wait for the backend to download/upload and convert the file.
-3. Select a 10-minute section with the section selector or previous/next controls.
-4. Drag across the waveform to select a segment.
-5. Choose an **Annotation task**. For speaker diarization, choose Speaker A, B, C, or D. Other tasks expose their corresponding manual label or text fields.
-6. Drag across the waveform to select a region, then click **Add annotation**.
-7. Review or delete segments in the annotation table.
-8. Export `annotations.json`.
+Keep both backend and frontend terminals running while using the application.
 
-For the default speaker-diarization task, the JSON retains `start`, `end`, and `speaker`. Other task modes add a `task` field and relevant task-specific values (for example `label`, `text`, `from_speaker`, `to_speaker`, or `speakers`). Example:
+## How to Use
+
+1. Import an audio recording using a YouTube URL or local upload.
+2. Wait for the backend to process the audio.
+3. Select a 10-minute waveform section.
+4. Drag across the waveform to select a speech segment.
+5. Choose the annotation task and relevant label.
+6. Click **Add annotation**.
+7. Review, search, or delete annotations.
+8. Export the final annotations as `annotations.json`.
+
+## Annotation Output
+
+The exported JSON contains audio information and annotated segments.
+
+Example:
 
 ```json
 {
   "audio_file": "example.m4a",
   "segments": [
-    { "start": 631.25, "end": 639.8, "task": "speaker_diarization", "speaker": "Speaker A" }
+    {
+      "start": 631.25,
+      "end": 639.8,
+      "task": "speaker_diarization",
+      "speaker": "Speaker A"
+    }
   ]
 }
 ```
 
-`start` and `end` are seconds from the beginning of the complete recording, not from the beginning of the currently displayed chunk.
+Timestamps are stored in seconds relative to the beginning of the complete recording.
 
-## Configuration
+## Current Implementation and Limitations
 
-If the backend is not at `http://localhost:8000`, create `frontend/.env`:
+TARANG currently provides a **manual audio annotation workflow**. The speaker-change, VAD, transcription, emotion, overlap, and sound-event modes allow users to create annotations manually; they do not automatically run corresponding AI models.
 
-```env
-VITE_API_URL=http://your-backend-host:8000
-```
+Annotations are maintained in the browser session and exported as JSON. The backend maintains its active audio registry in memory, so audio must be imported again after restarting the API.
 
-Restart Vite after changing the environment variable.
+This project is currently a local-development starter rather than a multi-user production service.
 
-## Important implementation notes
+## Future Scope
 
-- This is a local-development starter, not a multi-user production service. The backend keeps its active audio registry in memory; restarting the API requires importing the audio again. Files are written under `backend/data/`.
-- Annotation edits currently live in the browser session and are exported as JSON; they are not persisted to a server database.
-- Speaker-change, VAD, transcription, emotion, overlap, and sound-event modes are manual annotation workflows. They do not run automatic speaker-change detection, speech recognition, or emotion-classification models.
-- For production data collection, add authentication, project/dataset storage, persistent annotation APIs, audit history, and access controls.
-- Only import/download recordings that you have the rights and permission to use.
+- User authentication and role-based access.
+- Persistent project and annotation storage.
+- Multi-user annotation workflows.
+- Automatic speech recognition and speaker diarization integration.
+- Dataset management and annotation review tools.
+- Deployment for remote access.
+
+## Author
+
+**Audio Annotation Studio – TARANG**
+
+Repository: https://github.com/himanshikumawat224/audio-annotation-system
