@@ -1,4 +1,4 @@
-# TARANG – Audio Annotation Studio
+ Audio Annotation Studio
 
 A web-based audio annotation platform built using **React, FastAPI, and WaveSurfer.js**. TARANG provides an interface for importing audio, navigating waveforms, manually annotating speech segments, and exporting annotations in JSON format.
 
