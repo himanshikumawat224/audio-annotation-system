@@ -1,7 +1,19 @@
+/**
+ * Data Collection Component
+ *
+ * Manages the speech data collection workflow.
+ * Allows users to:
+ * - Select a domain and language.
+ * - Generate sentences using the backend Gemini API.
+ * - Record sentences using the microphone.
+ * - Preview and upload audio recordings.
+ * - Track recording progress.
+ * - Restore previously saved session data.
+ */
 import React, { useState, useEffect, useRef } from "react";
-
+// Base URL used to communicate with the FastAPI backend.
 const API_BASE = "http://127.0.0.1:8000";
-
+// Languages available for speech sentence generation and recording.
 const INDIAN_LANGUAGES = [
   "Assamese", "Bengali", "Bodo", "Dogri", "English",
   "Gujarati", "Hindi", "Kannada", "Kashmiri", "Konkani",
@@ -9,7 +21,7 @@ const INDIAN_LANGUAGES = [
   "Nepali", "Odia", "Punjabi", "Sanskrit", "Santali",
   "Sindhi", "Tamil", "Telugu", "Urdu",
 ];
-
+// Predefined subject domains used to generate context-specific sentences.
 const DOMAINS = [
   "Legal",
   "Agriculture",
@@ -25,21 +37,49 @@ const DOMAINS = [
   "Sports",
   "Daily Life",
 ];
-
+// Creates a delay between consecutive sentence-generation status checks.
 const sleep = (ms) =>
   new Promise((resolve) => setTimeout(resolve, ms));
-const STORAGE_KEY = "aurallab_data_collection";
+// Current and previous local storage keys.
+const STORAGE_KEY = "audio_annotation_studio_data_collection";
+const OLD_STORAGE_KEY = "aurallab_data_collection";
 
+/**
+ * Restores saved session data from localStorage.
+ * Migrates data from the previous storage key when necessary.
+ */
 const loadSavedData = () => {
   try {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    return saved ? JSON.parse(saved) : null;
+    const currentData = localStorage.getItem(STORAGE_KEY);
+
+    if (currentData) {
+      return JSON.parse(currentData);
+    }
+
+    const oldData = localStorage.getItem(OLD_STORAGE_KEY);
+
+    if (oldData) {
+      const parsedData = JSON.parse(oldData);
+      localStorage.setItem(STORAGE_KEY, oldData);
+      localStorage.removeItem(OLD_STORAGE_KEY);
+      return parsedData;
+    }
+
+    return null;
   } catch (error) {
     console.error("Could not restore saved session:", error);
     return null;
   }
 };
+/**
+ * DataCollection Component
+ *
+ * Manages sentence generation and audio recording.
+ * Maintains session information, recording progress,
+ * microphone state, and uploaded audio previews.
+ */
 export default function DataCollection() {
+  // Restore previously saved session data and initialize form values.
   const [savedData] = useState(loadSavedData);
 
   const [domain, setDomain] = useState(
@@ -57,7 +97,7 @@ export default function DataCollection() {
   const [sentenceCount, setSentenceCount] = useState(
   savedData?.sentenceCount || savedData?.session?.sentence_count || "20"
 );
-
+// Track API requests, sentence generation, and user feedback.
   const [loading, setLoading] = useState(false);
   const [generating, setGenerating] = useState(false);
 
@@ -68,13 +108,13 @@ export default function DataCollection() {
   );
 
   const [error, setError] = useState("");
-
+// Store the active data collection session and its generated sentences.
   const [session, setSession] = useState(savedData?.session || null);
 
   const [sentences, setSentences] = useState(
     savedData?.sentences || []
   );
-  // Audio recording states
+  // Manage recording navigation, microphone status, and audio previews.
   const [activeScreen, setActiveScreen] = useState("generate");
 const [currentSentenceIndex, setCurrentSentenceIndex] = useState(0);
 const [recordingSentenceId, setRecordingSentenceId] = useState(null);
@@ -84,13 +124,14 @@ const [recordedBlob, setRecordedBlob] = useState(null);
 const [recordedAudioUrl, setRecordedAudioUrl] = useState("");
 const [isRecording, setIsRecording] = useState(false);
 const [recordingTime, setRecordingTime] = useState(0);
+// Converts recording duration from seconds into MM:SS format.
 const formatRecordingTime = (seconds) => {
   const minutes = Math.floor(seconds / 60);
   const remainingSeconds = seconds % 60;
 
   return `${String(minutes).padStart(2, "0")}:${String(remainingSeconds).padStart(2, "0")}`;
 };
-
+// Maintain references to recording resources without triggering re-renders.
 const mediaRecorderRef = useRef(null);
 const audioChunksRef = useRef([]);
 const audioStreamRef = useRef(null);
@@ -99,6 +140,7 @@ const canvasRef = useRef(null);
 const audioContextRef = useRef(null);
 const animationFrameRef = useRef(null);
 const fileInputRefs = useRef({});
+// Persist session details and generated sentences in browser local storage.
   useEffect(() => {
   if (!session) {
     localStorage.removeItem(STORAGE_KEY);
@@ -126,6 +168,7 @@ const fileInputRefs = useRef({});
   language,
   sentenceCount,
 ]);
+// Update the recording duration every second while recording is active.
 useEffect(() => {
   let timer;
 
@@ -137,7 +180,13 @@ useEffect(() => {
 
   return () => clearInterval(timer);
 }, [isRecording]);
-// Upload audio to the FastAPI backend
+/**
+ * Uploads a recorded or selected audio file to the backend.
+ *
+ * @param {number|string} sentenceId - ID of the sentence being recorded.
+ * @param {File} file - Audio file to upload.
+ * @returns {Promise<boolean|undefined>} Whether the upload succeeded, or undefined if no session exists.
+ */
 const uploadRecording = async (sentenceId, file) => {
   if (!session?.session_id) {
     setError("Please generate a session before uploading audio.");
@@ -227,6 +276,10 @@ const uploadRecording = async (sentenceId, file) => {
     setUploadingSentenceId(null);
   }
 };
+/**
+ * Submits the reviewed recording for the current sentence.
+ * Moves to the next sentence after a successful upload.
+ */
 const submitCurrentRecording = async () => {
   if (!recordedBlob) {
     setError("Please record and review the sentence first.");
@@ -265,7 +318,12 @@ const submitCurrentRecording = async () => {
 };
 
 
-// Handle audio file selection
+/**
+ * Handles audio file selection and uploads the selected recording.
+ *
+ * @param {number|string} sentenceId - ID of the sentence.
+ * @param {Event} event - File input change event.
+ */
 const handleFileChange = async (sentenceId, event) => {
   const file = event.target.files?.[0];
 
@@ -277,7 +335,14 @@ const handleFileChange = async (sentenceId, event) => {
 };
 
 
-// Start microphone recording
+/**
+ * Starts microphone recording for the selected sentence.
+ *
+ * Requests microphone access, initializes MediaRecorder,
+ * and displays a live waveform using the Web Audio API.
+ *
+ * @param {number|string} sentenceId - ID of the sentence being recorded.
+ */
 const startRecording = async (sentenceId) => {
   try {
     if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
@@ -408,16 +473,24 @@ setIsRecording(true);
 };
 
 
-// Stop microphone recording
+/**
+ * Stops the active microphone recording.
+ * Finalizes the audio blob and prepares it for playback and submission.
+ */
 const stopRecording = () => {
   if (mediaRecorderRef.current?.state === "recording") {
     mediaRecorderRef.current.stop();
   }
 };
 
-  // Create a data collection session
-
-// Create session and automatically generate sentences
+/**
+ * Creates a new data collection session.
+ *
+ * Validates the selected domain, language, and sentence count,
+ * sends the session details to the backend, and starts generation.
+ *
+ * @param {Event} e - Form submission event.
+ */
 const handleSubmit = async (e) => {
   e.preventDefault();
 
@@ -487,7 +560,14 @@ const handleSubmit = async (e) => {
   }
 };
 
-  // Start Gemini generation and poll for its result
+/**
+ * Starts Gemini-based sentence generation for the active session.
+ *
+ * Sends a generation request to the backend and periodically
+ * checks the task status until generation succeeds or fails.
+ *
+ * @param {Object} [activeSession=session] - Session for which sentences are generated.
+ */
  const handleGenerate = async (activeSession = session) => {
   if (!activeSession?.session_id) {
       setError("Please create a session first.");
@@ -520,13 +600,12 @@ const handleSubmit = async (e) => {
           startData.detail || "Could not start sentence generation."
         );
       }
-
+// Store the task ID returned by the backend for status tracking.
       const taskId = startData.task_id;
 
       setMessage("Gemini is generating your sentences...");
 
-      // Check generation status every 3 seconds.
-      // Maximum wait: approximately 3 minutes.
+      // Poll the backend every three seconds, for a maximum of 60 attempts.
       for (let attempt = 0; attempt < 60; attempt++) {
         await sleep(3000);
 
@@ -541,7 +620,7 @@ const handleSubmit = async (e) => {
             statusData.detail || "Unable to check generation status."
           );
         }
-
+// Save generated sentences when the backend reports completion.
         if (statusData.status === "completed") {
           const generatedSentences = statusData.result;
 
@@ -565,7 +644,7 @@ const handleSubmit = async (e) => {
 
           return;
         }
-
+// Stop the generation workflow if the backend reports a failure.
         if (statusData.status === "failed") {
           throw new Error(
             statusData.error || "Gemini sentence generation failed."
@@ -591,7 +670,7 @@ const handleSubmit = async (e) => {
       setGenerating(false);
     }
   };
-
+// Render the sentence generation and audio recording interfaces.
   return (
     <div className="collection-page">
      

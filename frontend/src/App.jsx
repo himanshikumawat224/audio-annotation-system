@@ -37,15 +37,28 @@ import {
   Youtube,
 } from 'lucide-react';
 
+/**
+ * API configuration and application constants.
+ *
+ * API_URL stores the backend address used by the React
+ * application to communicate with the FastAPI server.
+ */
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
+/**
+ * Defines the available speakers and their visual properties.
+ * Each speaker has an ID, short label, color, and background tint.
+ */
 const SPEAKERS = [
   { id: 'Speaker A', short: 'A', color: '#5B7CFA', tint: '#EEF2FF' },
   { id: 'Speaker B', short: 'B', color: '#12A889', tint: '#E8F8F3' },
   { id: 'Speaker C', short: 'C', color: '#D58A35', tint: '#FFF4E7' },
   { id: 'Speaker D', short: 'D', color: '#A06BE0', tint: '#F5EEFF' },
 ];
-
+/**
+ * Defines the annotation tasks supported by the application.
+ * Each task contains a unique value, display label, and description.
+ */
 const ANNOTATION_TASKS = [
   { value: 'speaker_diarization', label: 'Speaker diarization', hint: 'Mark speech segments and assign each segment to a speaker.' },
   { value: 'speaker_change_detection', label: 'Speaker change detection', hint: 'Mark the transition window and identify the previous and next speaker.' },
@@ -56,9 +69,14 @@ const ANNOTATION_TASKS = [
   { value: 'sound_events', label: 'Non-speech sound events', hint: 'Label laughter, coughs, music, noise and other vocal events.' },
 ];
 
+/**
+ * Predefined labels used for emotion and non-speech sound annotations.
+ */
 const EMOTION_OPTIONS = ['Neutral', 'Happy', 'Sad', 'Angry', 'Fearful', 'Surprised', 'Disgusted', 'Frustrated'];
 const SOUND_EVENT_OPTIONS = ['Laughter', 'Cough', 'Sigh', 'Crying', 'Music', 'Applause', 'Background noise', 'Other'];
-
+/**
+ * Returns a readable label for an annotation based on its task type.
+ */
 function getAnnotationLabel(item) {
   if (item.task === 'speaker_change_detection') return `${item.from_speaker} → ${item.to_speaker}`;
   if (item.task === 'overlap_speech') return (item.speakers || []).join(' + ');
@@ -66,10 +84,16 @@ function getAnnotationLabel(item) {
   return item.label || item.speaker || '—';
 }
 
+/**
+ * Finds the display name associated with an annotation task.
+ */
 function getTaskLabel(value) {
   return ANNOTATION_TASKS.find((task) => task.value === value)?.label || 'Speaker diarization';
 }
 
+/**
+ * Converts a time value in seconds into HH:MM:SS format.
+ */
 function formatTime(value = 0) {
   const seconds = Math.max(0, Math.floor(value));
   const hours = Math.floor(seconds / 3600);
@@ -81,11 +105,17 @@ function formatTime(value = 0) {
     .join(':');
 }
 
+/**
+ * Converts a duration in seconds into a readable hour or minute value.
+ */
 function formatDuration(value = 0) {
   if (value >= 3600) return `${(value / 3600).toFixed(1)} hr`;
   return `${Math.round(value / 60)} min`;
 }
 
+/**
+ * Extracts a useful error message from a failed API response.
+ */
 async function readApiError(response) {
   try {
     const body = await response.json();
@@ -94,6 +124,26 @@ async function readApiError(response) {
     return `Request failed (${response.status})`;
   }
 }
+/**
+ * WaveformEditor Component
+ *
+ * Displays an audio waveform using WaveSurfer.js.
+ * Allows users to:
+ * - Play and pause the audio.
+ * - Select audio regions by dragging.
+ * - Adjust selected region boundaries.
+ * - Preview selected audio segments.
+ * - Display previously saved annotations on the waveform.
+ *
+ * @param {Object} props - Component properties.
+ * @param {Object} props.audio - Current audio file information.
+ * @param {number} props.chunkIndex - Index of the active audio section.
+ * @param {number} props.chunkStart - Start time of the section.
+ * @param {number} props.chunkEnd - End time of the section.
+ * @param {Array} props.annotations - Existing annotation records.
+ * @param {Function} props.onSelection - Callback for selection changes.
+ */
+
 
 function WaveformEditor({
   audio,
@@ -365,7 +415,24 @@ function WaveformEditor({
     </div>
   );
 }
+/**
+ * Main App Component
+ *
+ * Controls the Audio Annotation Studio interface.
+ *
+ * Responsibilities:
+ * - Manage application navigation and state.
+ * - Connect with the FastAPI backend.
+ * - Import audio from YouTube or local files.
+ * - Display and navigate audio sections.
+ * - Manage annotation tasks and speaker labels.
+ * - Add, search, and delete annotation segments.
+ * - Export annotation data as JSON.
+ */
+
 function App() {
+  // Application state: navigation, audio, annotation tasks, and UI status.
+
   const [apiOnline, setApiOnline] = useState(false);
   const [activePage, setActivePage] = useState('annotation');
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
@@ -394,7 +461,7 @@ function App() {
   const [search, setSearch] = useState('');
 
   const fileInputRef = useRef(null);
-
+// Check whether the backend API is available.
   useEffect(() => {
     fetch(`${API_URL}/api/health`)
       .then((response) => setApiOnline(response.ok))
@@ -410,6 +477,8 @@ function App() {
   const selectedDuration = selection
     ? Math.max(0, selection.end - selection.start)
     : 0;
+
+  // Filter and sort annotations according to the search query.
 
   const visibleAnnotations = useMemo(() => {
     const query = search.trim().toLowerCase();
@@ -435,7 +504,7 @@ function App() {
         formatTime(item.end).includes(query)
       );
   }, [annotations, search]);
-
+// Process a successful audio import response and update the workspace.
   const importResponse = useCallback(async (response) => {
     if (!response.ok) {
       throw new Error(await readApiError(response));
@@ -452,7 +521,7 @@ function App() {
     );
     setError('');
   }, []);
-
+// Import audio from a YouTube video using the backend API.
   const importYoutube = async (event) => {
     event?.preventDefault();
 
@@ -480,7 +549,7 @@ function App() {
       setBusyMessage('');
     }
   };
-
+// Upload a local audio file to the backend for processing.
   const importFile = async (file) => {
     if (!file) return;
 
@@ -510,12 +579,12 @@ function App() {
       }
     }
   };
-
+// Update the active audio section and clear the previous selection.
   const onChunkChange = (nextIndex) => {
     setChunkIndex(nextIndex);
     setSelection(null);
   };
-
+// Convert waveform-relative selection times into full-recording timestamps.
   const handleSelection = (local) => {
     if (!local || !audio) {
       setSelection(null);
@@ -527,7 +596,7 @@ function App() {
       end: chunkStart + local.end,
     });
   };
-
+// Create and store an annotation for the selected audio region.
   const addAnnotation = () => {
     if (!selection || selection.end <= selection.start) return;
 
@@ -589,13 +658,13 @@ function App() {
     setTranscriptText('');
     setNotice(`${getTaskLabel(annotationTask)} annotation added.`);
   };
-
+// Remove an annotation using its unique ID.
   const deleteAnnotation = (id) => {
     setAnnotations((previous) =>
       previous.filter((item) => item.id !== id)
     );
   };
-
+// Prepare annotation records for JSON export.
   const exportData = useMemo(
     () => ({
       audio_file: audio?.filename || '',
@@ -605,7 +674,7 @@ function App() {
     }),
     [audio, annotations]
   );
-
+// Generate and download the annotation data as a JSON file.
   const downloadJson = () => {
     const blob = new Blob(
       [JSON.stringify(exportData, null, 2)],
@@ -621,6 +690,7 @@ function App() {
 
     URL.revokeObjectURL(url);
   };
+// Download the original audio file from the backend.
 
   const downloadAudio = () => {
     if (!audio?.id) return;
@@ -634,7 +704,7 @@ function App() {
     anchor.click();
     anchor.remove();
   };
-
+// Navigate between audio sections.
   const setChunkByDelta = (delta) => {
     if (!audio) return;
 
@@ -657,7 +727,7 @@ function App() {
     Boolean(selection) &&
     (annotationTask !== 'transcription' || Boolean(transcriptText.trim())) &&
     (annotationTask !== 'speaker_change_detection' || fromSpeaker !== toSpeaker);
-
+// Render the application layout and active workspace.
   return (
     <div className={`app-shell ${sidebarCollapsed ? 'sidebar-collapsed' : ''}`}>
       <aside className={`sidebar ${sidebarCollapsed ? 'collapsed' : ''}`}>
@@ -668,8 +738,8 @@ function App() {
 
           <div>
             <div className="brand-name">
-              Aural<span>Lab</span>
-            </div>
+  Audio Annotation Studio
+</div>
             <div className="brand-caption">DATA WORKSPACE</div>
           </div>
         </div>
@@ -796,7 +866,7 @@ function App() {
                     DATA COLLECTION / DIARIZATION
                   </div>
 
-                  <h1>-</h1>
+<h1>Audio Annotation Studio</h1>
 
                   <p>
                     Turn long-form recordings into clean, speaker-labelled
@@ -1745,7 +1815,7 @@ function App() {
           )}
 
           <footer className="page-footer">
-            <span>© 2026 - · Audio Annotation Studio</span>
+<span>© 2026 Audio Annotation Studio</span>)
             <span>
               <Headphones size={14} />
               Built for speech data collection
