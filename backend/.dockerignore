@@ -1,0 +1,29 @@
+
+# Python virtual environments
+.venv/
+.venv314/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Generated audio and application data
+data/
+uploads/
+processed/
+chunks/
+
+# Git and editor files
+.git/
+.vscode/
+.idea/
+
+# Logs
+*.log
