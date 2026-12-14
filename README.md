@@ -60,6 +60,7 @@ These are currently manual annotation workflows. They do not execute automatic m
 | Sentence Generation | Google Gemini API |
 | Development Server | Vite |
 | Data Export | JSON |
+| Containerization | Docker, Docker Compose |
 
 ## Project Structure
 
@@ -69,6 +70,8 @@ audio-annotation-system/
 │   ├── api.py
 │   ├── list_models.py
 │   ├── requirements.txt
+│   ├── Dockerfile
+│   ├── .dockerignore
 │   └── data/
 │
 ├── frontend/
@@ -79,8 +82,11 @@ audio-annotation-system/
 │   │   └── styles.css
 │   ├── index.html
 │   ├── package.json
-│   └── package-lock.json
+│   ├── package-lock.json
+│   ├── Dockerfile
+│   └── .dockerignore
 │
+├── docker-compose.yml
 ├── .gitignore
 ├── README.md
 ├── run_backend.bat
@@ -89,22 +95,140 @@ audio-annotation-system/
 
 ## Requirements
 
+### Recommended: Docker Setup
+- Docker Desktop
+- Docker Compose (included with Docker Desktop)
+- Internet connection for downloading images and using YouTube imports and Gemini API requests
+
+### Alternative: Manual Setup
 - Python 3.10 or newer
 - Node.js 20 or newer
 - npm
-- Internet connection for YouTube imports and Gemini API requests
 - FFmpeg support through the configured backend setup
 
 ## Installation and Setup
 
-### 1. Clone the Repository
+### Option 1: Run Using Docker (Recommended)
+
+Docker Compose starts both the frontend and backend services together.
+
+#### 1. Install Docker Desktop
+
+Download and install Docker Desktop:
+
+https://www.docker.com/products/docker-desktop/
+
+Start Docker Desktop and ensure the Docker Engine is running.
+
+Verify the installation:
+
+```bash
+docker --version
+docker compose version
+```
+
+#### 2. Clone the Repository
 
 ```bash
 git clone https://github.com/himanshikumawat224/audio-annotation-system.git
 cd audio-annotation-system
 ```
 
-### 2. Set Up the Backend
+#### 3. Configure Environment Variables
+
+Create a `.env` file inside the `backend` directory:
+
+```text
+backend/.env
+```
+
+Add your Gemini API key:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Replace the example value with your actual API key.
+
+Do not commit `.env` files or API keys to GitHub.
+
+#### 4. Build and Start the Application
+
+From the root project directory, run:
+
+```bash
+docker compose up -d --build
+```
+
+This command builds the frontend and backend images and starts both containers in the background.
+
+#### 5. Access the Application
+
+Once the containers are running, open:
+
+| Service | URL |
+|---|---|
+| Frontend Application | http://localhost:5173 |
+| Backend API | http://localhost:8000 |
+| API Health Check | http://localhost:8000/api/health |
+| Interactive API Documentation | http://localhost:8000/docs |
+
+#### 6. Check Container Status
+
+```bash
+docker compose ps
+```
+
+To view application logs:
+
+```bash
+docker compose logs
+```
+
+To view backend logs:
+
+```bash
+docker compose logs backend
+```
+
+To view frontend logs:
+
+```bash
+docker compose logs frontend
+```
+
+#### 7. Stop the Application
+
+```bash
+docker compose down
+```
+
+This stops and removes the containers while preserving data stored in the mounted backend data directory.
+
+To start the application again:
+
+```bash
+docker compose up -d
+```
+
+To rebuild the images after making code or dependency changes:
+
+```bash
+docker compose up -d --build
+```
+
+### Option 2: Manual Installation
+
+Docker is not required when running the application manually.
+
+#### 1. Clone the Repository
+
+```bash
+git clone https://github.com/himanshikumawat224/audio-annotation-system.git
+cd audio-annotation-system
+```
+
+#### 2. Set Up the Backend
 
 Open a terminal in the project directory:
 
@@ -113,6 +237,12 @@ cd backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
+```
+
+Create a `.env` file inside the backend directory and configure the Gemini API key:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
 ```
 
 Start the FastAPI server:
@@ -141,7 +271,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 Then activate the environment again.
 
-### 3. Set Up the Frontend
+#### 3. Set Up the Frontend
 
 Open a second terminal in the project directory:
 
@@ -201,7 +331,23 @@ All timestamps are relative to the beginning of the complete recording, not the 
 
 ## Configuration
 
-If the backend is running on a different host or port, create a `.env` file inside the frontend directory:
+### Backend Configuration
+
+The backend uses environment variables for configuration, including the Gemini API key.
+
+Create `backend/.env`:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Do not commit API keys or other secrets to GitHub.
+
+### Frontend Configuration
+
+If the backend is running on a different host or port, configure the frontend API URL.
+
+Create a `.env` file inside the frontend directory:
 
 ```env
 VITE_API_URL=http://your-backend-host:8000
@@ -209,7 +355,17 @@ VITE_API_URL=http://your-backend-host:8000
 
 Restart the Vite development server after changing the environment variable.
 
-Configure Gemini API credentials using the backend's expected environment configuration. Do not commit API keys or other secrets to GitHub.
+For Docker Compose, the frontend service is configured to access the backend through `http://localhost:8000` from the browser.
+
+## Docker Configuration
+
+The project uses separate Dockerfiles for the frontend and backend.
+
+- **Backend Dockerfile:** Uses Python 3.11, installs backend dependencies and FFmpeg, and starts the FastAPI application using Uvicorn.
+- **Frontend Dockerfile:** Uses Node.js 20 Alpine, installs npm dependencies, and starts the Vite development server.
+- **Docker Compose:** Builds and runs both services, maps their ports, loads backend environment variables, and mounts the backend data directory.
+
+The backend data directory is mounted from the host into the backend container so that generated and processed files can persist when containers are recreated.
 
 ## Current Implementation and Limitations
 
