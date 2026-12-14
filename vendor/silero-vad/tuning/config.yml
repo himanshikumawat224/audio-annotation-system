@@ -1,0 +1,25 @@
+
+# Load the pretrained Silero VAD model automatically
+jit_model_path: ''
+use_torchhub: True
+
+# Fine-tune the 16 kHz model
+tune_8k: False
+
+# Your prepared datasets
+train_dataset_path: '/Users/khushigoyal/Downloads/Speech_diarization/outputs/silero_training_data/train.feather'
+val_dataset_path: '/Users/khushigoyal/Downloads/Speech_diarization/outputs/silero_training_data/val.feather'
+
+# Save the new model separately; preserve existing checkpoints
+model_save_path: '/Users/khushigoyal/Downloads/Speech_diarization/models/silero_es2002_finetuned.jit'
+
+# Training parameters
+noise_loss: 0.5
+max_train_length_sec: 8
+aug_prob: 0.0
+
+learning_rate: 0.0001
+batch_size: 4
+num_workers: 0
+num_epochs: 5
+device: 'cpu'
