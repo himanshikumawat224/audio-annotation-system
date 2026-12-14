@@ -1,0 +1,20 @@
+# Python dependencies for the AI-Based Speaker Diarization Pipeline
+# Python 3.10 or 3.11 recommended.
+#
+# Install PyTorch and torchaudio using the official PyTorch selector if
+# the default pip installation is incompatible with your operating system
+# or hardware: https://pytorch.org/get-started/locally/
+
+numpy
+scipy
+soundfile
+pandas
+pyarrow
+scikit-learn
+torch
+torchaudio
+transformers
+huggingface-hub
+speechbrain
+silero-vad
+omegaconf

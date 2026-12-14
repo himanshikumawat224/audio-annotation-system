@@ -1,0 +1,11 @@
+numpy
+scipy
+soundfile
+pandas
+pyarrow
+scikit-learn
+transformers
+huggingface-hub
+speechbrain
+silero-vad
+omegaconf

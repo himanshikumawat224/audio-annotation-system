@@ -13,3 +13,7 @@ vendor/silero-vad/.git/
 outputs/
 data/uploaded/*
 
+.env
+.env.*
+!.env.example
+

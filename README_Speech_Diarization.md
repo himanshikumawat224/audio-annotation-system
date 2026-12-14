@@ -654,3 +654,14 @@ Do not overwrite or mix outputs from different recordings or experiments when co
 The React/FastAPI Audio Annotation Studio is a separate application. It supports audio upload/YouTube import, waveform viewing, manual segment annotation and JSON export. This Python repository consumes audio and annotation JSON files; it does not start the React frontend or FastAPI server.
 
 To use annotations created in the Studio, export the JSON and provide the corresponding original audio file to the Python pipeline. Make sure the annotation timestamps refer to that exact recording.
+
+## 19. Docker Usage
+
+A CPU-based Docker image is available on Docker Hub.
+
+**Docker Hub:** https://hub.docker.com/r/khushiiii06/speaker-diarization
+
+### Pull the image
+
+```bash
+docker pull khushiiii06/speaker-diarization:latest
