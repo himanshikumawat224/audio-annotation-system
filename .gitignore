@@ -1,4 +1,15 @@
-__pycache__/
+# Python environment
 .venv/
+.venv_old/
+__pycache__/
+*.py[cod]
+
+# Silero VAD internal Git history
+vendor/silero-vad/.git/
+
+# Temporary and generated files
+.DS_Store
+*.log
 outputs/
-*.pyc
+data/uploaded/*
+
